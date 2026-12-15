@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>INF2 Lab 3D – Lógica de Programação</title>
+  <meta name="description" content="Laboratório 3D de lógica de programação: escreva em Portugol e veja o fluxograma e a memória funcionando.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 8 92 50 50 92 8 50z' fill='%2322c55e' stroke='%230b1b34' stroke-width='6'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/inf2lab.css">
+</head>
+<body data-tela="inicio">
+  <header id="top">
+    <a id="casa" href="./" title="Todos os encontros">INF2 <b>Lab 3D</b></a>
+    <select id="sel" aria-label="Escolher encontro"></select>
+    <button id="cheia" title="Tela cheia" aria-label="Tela cheia"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+  </header>
+  <main id="home"></main>
+  <main id="aula">
+    <aside>
+      <div class="cab"><h1 id="tit"></h1><p id="sub"></p></div>
+      <nav id="modos" aria-label="Atividades"></nav>
+      <div id="painel"></div>
+      <div id="msg" role="status"></div>
+    </aside>
+    <section id="palco">
+      <div id="view"><button id="cam" title="Voltar a câmera para o lugar">Recentrar</button><div id="perg" hidden></div></div>
+      <div id="ctl">
+        <button id="play" class="pri">Executar</button><button id="passo">Um passo</button><button id="zero">Recomeçar</button>
+        <label class="vel">Velocidade <input id="vel" type="range" min="0.4" max="5" step="0.1" value="1.2"></label>
+        <label class="chk"><input id="prev" type="checkbox"> Quero prever as decisões</label>
+      </div>
+      <div id="baixo"><div id="abas"><button data-a="saida" class="on">Saída</button><button data-a="mesa">Teste de mesa</button></div><div id="saida"></div><div id="mesa" hidden></div></div>
+    </section>
+  </main>
+  <div id="carga">Carregando o laboratório 3D…</div>
+  <noscript>Este laboratório precisa de JavaScript ativado.</noscript>
+  <script src="dados.js"></script>
+  <script src="js/inf2lab.min.js"></script>
+</body>
+</html>

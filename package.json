@@ -1,0 +1,9 @@
+{
+  "name": "inf2-lab-3d",
+  "version": "1.0.0",
+  "description": "INF2 Lab 3D - Lógica de Programação",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs" },
+  "devDependencies": { "esbuild": "^0.28.2", "three": "^0.187.0" }
+}

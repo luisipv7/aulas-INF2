@@ -1,0 +1,1 @@
+Fontes em fonts/: Nunito, Fira Code e Press Start 2P, todas sob a SIL Open Font License 1.1 (https://openfontlicense.org).
