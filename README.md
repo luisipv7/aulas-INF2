@@ -10,14 +10,15 @@ Abra direto em um encontro com `index.html?aula=12` (de 1 a 20).
 - **Quero prever as decisões:** a execução para em cada losango e pergunta se é true ou false.
 - **Montar:** as linhas do algoritmo aparecem embaralhadas para o aluno ordenar.
 - **Desafio:** o aluno escreve a solução e o laboratório corrige com casos de teste.
+- **Exercícios** (encontros 2 a 20): 268 exercícios de programar da apostila, com a mesma numeração e correção automática. O rascunho e os acertos ficam salvos no navegador do aluno.
 - **Torres de Hanói** (encontro 1) e **Expressão 3D** (encontros 6 e 7): resolve expressões conta por conta, respeitando a precedência.
 
 
 ## Editar
 
-Textos, algoritmos, entradas e testes dos desafios ficam em `dados.js`. Não precisa recompilar. O código-fonte está em `codigo-fonte/`; para recompilar: `npm install` e `npm run build`.
+Textos, algoritmos, entradas, testes dos desafios e exercícios ficam em `dados.js`. Não precisa recompilar. O código-fonte está em `codigo-fonte/`; para recompilar: `npm install` e `npm run build`.
 
-As soluções dos desafios não estão aqui. Elas ficam no Gabarito do Professor, que não deve ir para o repositório.
+As soluções dos desafios e dos exercícios não estão aqui. Elas ficam no Gabarito do Professor, que não deve ir para o repositório.
 
 ## Portugol aceito
 

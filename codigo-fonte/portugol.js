@@ -166,3 +166,6 @@ export function confere(saida, esperado) {
   if (soNum) return nums.length === esperado.length && esperado.every((x, i) => Math.abs(x - nums[i]) < 0.011);
   let resto = tx; for (const x of esperado) { const k = typeof x === 'number' ? fmt(x) : norm(x); const i = resto.search(new RegExp('(^|[^a-z0-9.-])' + k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![a-z0-9])')); if (i < 0) return false; resto = resto.slice(i + k.length); } return true;
 }
+
+// Modo exato: a saída precisa ter só o que foi pedido (ignora acentos, maiúsculas e espaços).
+export const exato = (saida, esperado) => norm(saida.map(v => typeof v === 'number' ? fmt(v) : v).join(' ')) === norm(esperado.map(v => typeof v === 'number' ? fmt(v) : v).join(' '));
