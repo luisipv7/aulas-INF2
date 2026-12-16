@@ -1,16 +1,10 @@
 // Textos e algoritmos do laboratório. Edite com cuidado: cada algoritmo fica entre crases (`). Não precisa recompilar.
 // c = algoritmo, in = valores de entrada, par = algoritmo usado em "Montar", te = testes do desafio [[entradas], [saídas]]
 // exs = exercícios da apostila corrigidos aqui: k = número, n = nível, b = algoritmo com erro, x = correção exata
+// qz = quiz: q = pergunta, o = opções, r = posição da certa (começa em 0), p = explicação
 window.INF2 = [
-{ n: 1, tit: "O que é um algoritmo?", sub: "Dados, informação e as Torres de Hanói", especial: "hanoi", 
-  obs: "Jogue com 3 anéis e tente terminar em 7 movimentos. Depois clique em Resolver e acompanhe qual regra o computador repete.",
-  alg: {
- },
-  des: { t: "Hanói com 4 anéis", e: "Resolva com 4 anéis no laboratório 3D. Anote cada movimento como um passo do algoritmo. Quantos passos você usou? O mínimo é 15." },
-  exs: [] },
-
-{ n: 2, tit: "Como resolver problemas", sub: "Análise, síntese e modelagem", par: "canetas", parIn: [[3,14,50]],
-  obs: "Rode \"Canetas com conferência\" duas vezes: com 30, 67, 100 e depois com 10, 15, 10. Veja por qual caminho a bolinha passa em cada caso.",
+{ n: 1, tit: "O que é um algoritmo?", sub: "Entrada, processamento, saída e como resolver problemas", especial: "hanoi", par: "canetas", parIn: [[3,14,50]],
+  obs: "Rode \"Canetas com conferência\" duas vezes: com 30, 67, 100 e depois com 10, 15, 10. Veja por qual caminho a bolinha passa em cada caso.", obsH: "Jogue com 3 anéis e tente terminar em 7 movimentos. Depois clique em Resolver e acompanhe qual regra o computador repete.",
   alg: {
     canetas: { t: "Preço de cada caneta", in: [30,67,100], c: `Início
   Ler(N, Y, Z)
@@ -32,17 +26,23 @@ Fim` } },
 
   Exibir()
 Fim` },
-  exs: [
-    { k: 4, n: 1, e: "Leia a quantidade de ingressos e o preço de cada um. Mostre o total.", te: [[[4,12],[48]],[[3,25.5],[76.5]]] },
-    { k: 10, n: 2, e: "Leia a idade de uma pessoa em anos e mostre a idade aproximada em dias, com anos de 365 dias.", te: [[[10],[3650]],[[16],[5840]]] },
-    { k: 11, n: 2, e: "Leia a distância da viagem em km e o consumo do carro em km/l. Mostre quantos litros serão gastos.", te: [[[300,12],[25]],[[90,10],[9]]] },
-    { k: 12, n: 2, e: "Cada pizza tem 8 fatias. Leia o número de pizzas e de pessoas e mostre quantas fatias cada um come.", te: [[[3,6],[4]],[[2,5],[3.2]]] },
-    { k: 16, n: 3, e: "(Adaptado do livro 1.10) Siga as instruções para A = 10 e B = 2: comece com C = 0; enquanto A >= B, subtraia B de A e some 1 em C. Quanto valem C e A no fim? O que esse algoritmo calcula? Teste também com 15 e 4.", te: [[[10,2],[5,0]],[[15,4],[3,3]]] },
-    { k: 17, n: 3, e: "Leia o salário fixo, o total vendido e o percentual de comissão. Mostre o salário do mês.", te: [[[1500,10000,5],[2000]],[[1200,0,5],[1200]]] },
-    { k: 18, n: 3, e: "Regra de três: se A custa B, quanto custa C? Leia A, B e C. Exemplo: 2 kg custam 10, então 5 kg custam 25.", te: [[[2,10,5],[25]],[[4,6,10],[15]]] }] },
 
-{ n: 3, tit: "Fluxogramas", sub: "Propriedades de um algoritmo e os símbolos da ISO 5807", par: "area", parIn: [[3,10]],
-  obs: "Siga a bolinha. Antes de cada passo, diga em voz alta qual símbolo vem a seguir e o que ele vai fazer com a memória.",
+  exs: [
+    { k: 7, n: 1, e: "Leia a quantidade de ingressos e o preço de cada um. Mostre o total.", te: [[[4,12],[48]],[[3,25.5],[76.5]]] },
+    { k: 14, n: 2, e: "Leia a idade de uma pessoa em anos e mostre a idade aproximada em dias, com anos de 365 dias.", te: [[[10],[3650]],[[16],[5840]]] },
+    { k: 15, n: 2, e: "Cada pizza tem 8 fatias. Leia o número de pizzas e de pessoas e mostre quantas fatias cada um come.", te: [[[3,6],[4]],[[2,5],[3.2]]] },
+    { k: 18, n: 3, e: "Leia o salário fixo, o total vendido e o percentual de comissão. Mostre o salário do mês.", te: [[[1500,10000,5],[2000]],[[1200,0,5],[1200]]] },
+    { k: 19, n: 3, e: "Regra de três: se A custa B, quanto custa C? Leia A, B e C. Exemplo: 2 kg custam 10, então 5 kg custam 25.", te: [[[2,10,5],[25]],[[4,6,10],[15]]] }],
+  qz: [
+    { q: "Qual é o próximo número? 51, 9, 51, 12, 51, 15, 51, …", o: ["14","18","21","24"], r: 1, p: "O 51 se repete e, no meio, outra sequência sobe de 3 em 3: 9, 12, 15, 18." },
+    { q: "Complete: MCD, NEF, OGH, ___, QKL", o: ["CMN","UJI","PIJ","IJT"], r: 2, p: "A primeira letra avança uma casa (M, N, O, P, Q) e o par seguinte segue o alfabeto (CD, EF, GH, IJ, KL)." },
+    { q: "Maria corre mais rápido que Ana. Sílvia corre mais rápido que Maria. A frase “Ana corre mais rápido que Sílvia” é:", o: ["Verdadeira","Falsa","Não dá para saber"], r: 1, p: "A ordem é Sílvia, Maria, Ana. Ana é a mais lenta." },
+    { q: "Diogo viu mais filmes que Felipe. Daniel também viu mais filmes que Felipe. A frase “Daniel viu mais filmes que Diogo” é:", o: ["Verdadeira","Falsa","Não dá para saber"], r: 2, p: "Só sabemos que os dois passaram de Felipe. Nada compara Diogo com Daniel." },
+    { q: "Cinco caixas estão empilhadas. A de suco está no topo. A de iogurte é a terceira. Há duas caixas entre a de suco e a de macarrão. As outras são de leite e de detergente. Qual está no fundo?", o: ["Macarrão","Leite","Detergente","Leite ou detergente: não dá para saber"], r: 3, p: "Suco em 1º, iogurte em 3º e macarrão em 4º. Sobram o 2º e o 5º lugares para leite e detergente, sem pista que decida." },
+    { q: "Meu gato mia sempre que está com fome e sempre que vê um rato. Agora ele não está miando. O que dá para concluir?", o: ["Ele não está com fome e não está vendo um rato","Ele não está com fome, mas pode estar vendo um rato","Ele está dormindo","Nada"], r: 0, p: "Se uma das duas coisas acontecesse, ele miaria. Como não mia, nenhuma acontece." }] },
+
+{ n: 2, tit: "Fluxogramas e português estruturado", sub: "O mesmo algoritmo, desenhado e escrito", par: "temp", parIn: [[0]],
+  obs: "Digite seu próprio algoritmo no editor e clique em Executar: o fluxograma 3D é redesenhado a partir do texto. Troque a ordem de duas linhas e veja o que acontece.",
   alg: {
     area: { t: "Área do triângulo", in: [6,4], c: `Início
   Ler(b, h)
@@ -58,31 +58,7 @@ Fim` },
   Ler(a, b)
   m ← (a + b) / 2
   Exibir(m)
-Fim` } },
-  des: { t: "Cerca do terreno", e: "Leia o comprimento e a largura de um terreno retangular e mostre quantos metros de cerca são necessários para dar uma volta completa.", te: [[[10,5],[30]],[[7,7],[28]],[[12.5,4],[33]]], base: `Início
-  Ler(c, l)
-
-  Exibir()
 Fim` },
-  exs: [
-    { k: 2, n: 1, e: "Desenhe o fluxograma que lê um número e mostra o seu dobro.", te: [[[7],[14]],[[2.5],[5]]] },
-    { k: 5, n: 1, e: "Desenhe o fluxograma que lê um número e mostra a metade dele.", te: [[[9],[4.5]],[[10],[5]]] },
-    { k: 6, n: 1, e: "Desenhe o fluxograma da área de um quadrado a partir do lado.", te: [[[6],[36]],[[1.5],[2.25]]] },
-    { k: 7, n: 1, e: "Desenhe o fluxograma que lê três números e mostra a soma.", te: [[[1,2,3],[6]],[[10,-4,5],[11]]] },
-    { k: 8, n: 2, e: "(Livro 3.13) Desenhe o fluxograma da média de dois números digitados.", te: [[[7,8],[7.5]]] },
-    { k: 10, n: 2, e: "A nota final tem prova com peso 3 e trabalho com peso 2. Leia o trabalho e depois a prova e mostre a média ponderada.", te: [[[7,8],[7.6]],[[10,5],[7]]] },
-    { k: 11, n: 2, e: "Leia uma altura em metros e mostre em centímetros.", te: [[[1.75],[175]],[[2],[200]]] },
-    { k: 12, n: 2, e: "Leia o raio e mostre a área do círculo: pi vezes o raio ao quadrado.", te: [[[2],[12.5664]],[[1],[3.1416]]] },
-    { k: 14, n: 2, e: "Leia os três lados de um triângulo e mostre o perímetro.", te: [[[3,4,5],[12]],[[2,2,3],[7]]] },
-    { k: 15, n: 2, e: "Leia comprimento, largura e altura de uma caixa e mostre o volume.", te: [[[2,3,4],[24]],[[5,5,5],[125]]] },
-    { k: 16, n: 3, e: "Desenhe o fluxograma que calcula quantos litros de tinta são necessários para pintar uma parede. Leia largura e altura em metros; cada litro pinta 6 m².", te: [[[6,3],[3]],[[4,3],[2]]] },
-    { k: 17, n: 3, e: "Juros simples: leia o capital, a taxa mensal em % e o número de meses. Mostre o montante (capital mais juros).", te: [[[1000,2,5],[1100]],[[200,10,1],[220]]] },
-    { k: 18, n: 3, e: "Leia a altura de uma escada e a altura de cada degrau, em cm. Mostre quantos degraus ela tem (a divisão é exata).", te: [[[300,15],[20]],[[180,18],[10]]] },
-    { k: 19, n: 3, e: "Leia a distância em km e o tempo em horas. Mostre a velocidade média em m/s (divida km/h por 3.6).", te: [[[180,2],[25]],[[36,1],[10]]] }] },
-
-{ n: 4, tit: "Português estruturado", sub: "Ler, processar e Exibir em Portugol", par: "temp", parIn: [[0]],
-  obs: "Digite seu próprio algoritmo no editor e clique em Executar: o fluxograma 3D é redesenhado a partir do texto. Troque a ordem de duas linhas e veja o que acontece.",
-  alg: {
     minimo: { t: "O menor algoritmo", in: [], c: `Início
 Fim` },
     temp: { t: "De Celsius para Fahrenheit", in: [25], c: `Início
@@ -100,26 +76,23 @@ Fim` } },
 
   Exibir()
 Fim` },
-  exs: [
-    { k: 1, n: 1, e: "Escreva em Portugol o algoritmo que lê um número e mostra o seu triplo.", te: [[[4],[12]]] },
-    { k: 3, n: 1, e: "Transforme em Portugol: Início → Ler lado → area ← lado * lado → Exibir area → Fim.", te: [[[5],[25]]] },
-    { k: 4, n: 1, e: "Leia o nome de uma pessoa e mostre 'Bem-vindo,' seguido do nome.", te: [[["Ana"],["Bem-vindo","Ana"]],[["Rui"],["Bem-vindo","Rui"]]] },
-    { k: 5, n: 1, e: "Leia dois números e mostre a soma e o produto, nessa ordem.", te: [[[3,4],[7,12]],[[10,-2],[8,-20]]] },
-    { k: 6, n: 1, e: "Leia um número e mostre o dobro e a metade, nessa ordem.", te: [[[10],[20,5]],[[3],[6,1.5]]] },
-    { k: 8, n: 2, e: "(Livro 3.20) Leia uma temperatura em °F e mostre em °C. Fórmula: C = 5 * (F − 32) / 9.", te: [[[77],[25]],[[212],[100]]] },
-    { k: 9, n: 2, e: "Leia o valor da hora e as horas trabalhadas no mês. Mostre o salário bruto.", te: [[[20,160],[3200]]] },
-    { k: 10, n: 2, e: "Leia uma distância em km e mostre em milhas. Uma milha tem 1.609 km.", te: [[[16.09],[10]],[[1.609],[1]]] },
-    { k: 11, n: 2, e: "Leia o total da compra e o valor pago e mostre o troco.", te: [[[37.5,50],[12.5]],[[20,20],[0]]] },
-    { k: 12, n: 2, e: "Leia o valor da conta do restaurante e mostre o total com 10% de serviço.", te: [[[80],[88]],[[50],[55]]] },
-    { k: 13, n: 2, e: "Leia o tamanho de um arquivo em megabytes e a velocidade da internet em megabits por segundo. Mostre o tempo em segundos. Cada byte tem 8 bits.", te: [[[100,50],[16]],[[25,100],[2]]] },
-    { k: 14, n: 2, e: "Uma loja acrescenta 5% no total das compras parceladas. Leia o total e o número de parcelas e mostre o valor de cada parcela.", te: [[[200,4],[52.5]],[[1000,10],[105]]] },
-    { k: 16, n: 3, e: "Leia quatro notas de prova e quatro de trabalho. Mostre a média final: 80% da média das provas mais 20% da média dos trabalhos (adaptado do livro 3.19).", te: [[[6,7,8,7,10,9,8,9],[7.4]]] },
-    { k: 17, n: 3, e: "Leia um valor em reais e a cotação do dólar. Mostre quantos dólares dá para comprar.", te: [[[550,5.5],[100]],[[100,5],[20]]] },
-    { k: 18, n: 3, e: "Leia a distância da viagem, o consumo do carro em km/l e o preço do litro. Mostre o gasto com combustível.", te: [[[300,10,6],[180]],[[120,12,5.5],[55]]] },
-    { k: 19, n: 3, e: "Leia os votos do candidato A, do candidato B e os brancos. Mostre o percentual de cada um, nessa ordem.", te: [[[50,30,20],[50,30,20]],[[10,10,20],[25,25,50]]] },
-    { k: 20, n: 3, e: "Leia o salário e o percentual de reajuste. Mostre o novo salário e o valor do aumento, nessa ordem.", te: [[[2000,10],[2200,200]],[[1500,4],[1560,60]]] }] },
 
-{ n: 5, tit: "Variáveis e tipos de dados", sub: "Caixinhas de memória, nomes e atribuição", par: "troca", parIn: [[9,1]],
+  exs: [
+    { k: 3, n: 1, e: "Desenhe o fluxograma que lê um número e mostra a metade dele.", te: [[[9],[4.5]],[[10],[5]]] },
+    { k: 5, n: 1, e: "Transforme em Portugol: Início → Ler lado → area ← lado * lado → Exibir area → Fim.", te: [[[5],[25]]] },
+    { k: 6, n: 1, e: "Leia dois números e mostre a soma e o produto, nessa ordem.", te: [[[3,4],[7,12]],[[10,-2],[8,-20]]] },
+    { k: 9, n: 2, e: "A nota final tem prova com peso 3 e trabalho com peso 2. Leia o trabalho e depois a prova e mostre a média ponderada.", te: [[[7,8],[7.6]],[[10,5],[7]]] },
+    { k: 11, n: 2, e: "Leia os três lados de um triângulo e mostre o perímetro.", te: [[[3,4,5],[12]],[[2,2,3],[7]]] },
+    { k: 12, n: 2, e: "(Livro 3.20) Leia uma temperatura em °F e mostre em °C. Fórmula: C = 5 * (F − 32) / 9.", te: [[[77],[25]],[[212],[100]]] },
+    { k: 13, n: 2, e: "Leia o valor da hora e as horas trabalhadas no mês. Mostre o salário bruto.", te: [[[20,160],[3200]]] },
+    { k: 14, n: 2, e: "Leia o total da compra e o valor pago e mostre o troco.", te: [[[37.5,50],[12.5]],[[20,20],[0]]] },
+    { k: 15, n: 2, e: "Leia o valor da conta do restaurante e mostre o total com 10% de serviço.", te: [[[80],[88]],[[50],[55]]] },
+    { k: 17, n: 3, e: "Leia quatro notas de prova e quatro de trabalho. Mostre a média final: 80% da média das provas mais 20% da média dos trabalhos (adaptado do livro 3.19).", te: [[[6,7,8,7,10,9,8,9],[7.4]]] },
+    { k: 18, n: 3, e: "Leia a distância da viagem, o consumo do carro em km/l e o preço do litro. Mostre o gasto com combustível.", te: [[[300,10,6],[180]],[[120,12,5.5],[55]]] },
+    { k: 19, n: 3, e: "Leia o salário e o percentual de reajuste. Mostre o novo salário e o valor do aumento, nessa ordem.", te: [[[2000,10],[2200,200]],[[1500,4],[1560,60]]] },
+    { k: 20, n: 3, e: "Leia a distância em km e o tempo em horas. Mostre a velocidade média em m/s (divida km/h por 3.6).", te: [[[180,2],[25]],[[36,1],[10]]] }] },
+
+{ n: 3, tit: "Variáveis e tipos de dados", sub: "Caixinhas de memória, nomes e atribuição", par: "troca", parIn: [[9,1]],
   obs: "Compare \"Troca com erro\" e \"Troca com variável auxiliar\" passo a passo. Em que passo o valor 3 some da memória?",
   alg: {
     incremento: { t: "A recebe A + 1", in: [5], c: `Início
@@ -152,6 +125,7 @@ Fim` } },
 
   Exibir(A, B, C)
 Fim` },
+
   exs: [
     { k: 10, n: 2, e: "Leia o nome e a idade de uma pessoa e mostre: \"Olá, NOME, ano que vem você terá X anos\".", te: [[["Ana",15],["Ana",16]]] },
     { k: 11, n: 2, e: "Leia um número inteiro e mostre o antecessor e o sucessor.", te: [[[7],[6,8]],[[0],[-1,1]]] },
@@ -162,7 +136,7 @@ Fim` },
     { k: 17, n: 3, e: "(Livro 3.10) Troque x e y usando só as duas variáveis, com somas e subtrações. Faça o teste de mesa com x = 3 e y = 8.", te: [[[3,8],[8,3]]] },
     { k: 18, n: 3, e: "Leia A, B, C e D e inverta a ordem dos valores dentro das variáveis. Mostre A, B, C e D.", te: [[[1,2,3,4],[4,3,2,1]],[[5,6,7,8],[8,7,6,5]]] }] },
 
-{ n: 6, tit: "Expressões aritméticas", sub: "Operadores, div, mod e precedência", especial: "expr", exprs: ["24/6/2 - 127 div 7 mod 5","(18/3/2-1)*5-4-(2+3+5)/2","7 mod 4 - 8/(3+1)","2 + 3 * 4","(2 + 3) * 4"], par: "notas", parIn: [[263]],
+{ n: 4, tit: "Expressões aritméticas", sub: "Operadores, div, mod e precedência", especial: "expr", exprs: ["24/6/2 - 127 div 7 mod 5","(18/3/2-1)*5-4-(2+3+5)/2","7 mod 4 - 8/(3+1)","2 + 3 * 4","(2 + 3) * 4"], par: "notas", parIn: [[263]],
   obs: "Na aba Expressão 3D, adivinhe qual conta será feita primeiro antes de clicar em Próxima conta. Digite também as suas próprias expressões.",
   alg: {
     divmod: { t: "Quociente e resto", in: [17,5], c: `Início
@@ -190,6 +164,7 @@ Fim` } },
 
   Exibir(h, m, s)
 Fim` },
+
   exs: [
     { k: 5, n: 1, e: "Leia um número inteiro positivo e mostre o último algarismo.", te: [[[2026],[6]],[[50],[0]]] },
     { k: 6, n: 1, e: "Leia os dois catetos de um triângulo retângulo e mostre a hipotenusa.", te: [[[3,4],[5]],[[6,8],[10]]] },
@@ -205,7 +180,7 @@ Fim` },
     { k: 19, n: 3, e: "(Livro 3.42) Juros compostos: leia o valor inicial, a taxa mensal em % e o número de meses. Dica: x elevado a y é exp(y * ln(x)).", te: [[[1000,10,2],[1210]],[[500,0,12],[500]]] },
     { k: 20, n: 3, e: "Leia a hora e o minuto em que um filme começa e a duração em minutos. Mostre a hora e o minuto em que termina, mesmo depois da meia-noite.", te: [[[22,30,150],[1,0]],[[14,10,95],[15,45]]] }] },
 
-{ n: 7, tit: "Comparar e combinar condições", sub: "Operadores relacionais e lógicos", especial: "expr", exprs: ["not ((-1 > 0) and ((7 - 3) > 2))","(16 >= 16) and (true)","(2 >= 5) and (1 <> 0) and not (6 <= 2*3) or (10 <> 10)","(5 > 3) or (2 > 9)","not (4 = 4)"], par: "intervalo", parIn: [[5],[0]],
+{ n: 5, tit: "Comparar e combinar condições", sub: "Operadores relacionais e lógicos", especial: "expr", exprs: ["not ((-1 > 0) and ((7 - 3) > 2))","(16 >= 16) and (true)","(2 >= 5) and (1 <> 0) and not (6 <= 2*3) or (10 <> 10)","(5 > 3) or (2 > 9)","not (4 = 4)"], par: "intervalo", parIn: [[5],[0]],
   obs: "Na aba Expressão 3D, veja as comparações virarem true (verde) e false (vermelho) e depois se combinarem.",
   alg: {
     catraca: { t: "Catraca do cinema", in: [17,1], c: `Início
@@ -224,6 +199,7 @@ Fim` } },
 
   Exibir()
 Fim` },
+
   exs: [
     { k: 5, n: 1, e: "Leia um número e mostre true se ele for positivo.", te: [[[5],["true"]],[[-1],["false"]],[[0],["false"]]], x: 1 },
     { k: 6, n: 1, e: "Leia um inteiro e mostre true se ele for par.", te: [[[4],["true"]],[[7],["false"]]], x: 1 },
@@ -234,9 +210,15 @@ Fim` },
     { k: 17, n: 3, e: "Um ano é bissexto quando é divisível por 4 e não por 100, ou quando é divisível por 400. Escreva o algoritmo que lê o ano e mostra true ou false. Teste com 2024, 1900 e 2000.", te: [[[2024],["true"]],[[1900],["false"]],[[2000],["true"]]], x: 1 },
     { k: 18, n: 3, e: "Leia dois números e mostre true se exatamente um deles for positivo.", te: [[[1,-1],["true"]],[[1,1],["false"]],[[-2,-3],["false"]]], x: 1 },
     { k: 19, n: 3, e: "Leia três números e mostre true se todos forem iguais.", te: [[[2,2,2],["true"]],[[2,2,3],["false"]],[[3,2,2],["false"]]], x: 1 },
-    { k: 20, n: 3, e: "O turno da noite vai das 22 às 5 horas. Leia a hora (0 a 23) e mostre true se for turno da noite.", te: [[[23],["true"]],[[3],["true"]],[[12],["false"]]], x: 1 }] },
+    { k: 20, n: 3, e: "O turno da noite vai das 22 às 5 horas. Leia a hora (0 a 23) e mostre true se for turno da noite.", te: [[[23],["true"]],[[3],["true"]],[[12],["false"]]], x: 1 }],
+  qz: [
+    { q: "Com a = 100 e b = 50, quanto vale (a / b = 2) or (b - a > 0)?", o: ["true","false","Dá erro"], r: 0, p: "100 / 50 = 2 é true. No or, basta um lado verdadeiro." },
+    { q: "Com x = 7, y = 9 e z = 5, quanto vale (x > y) and not (y > z)?", o: ["true","false","Dá erro"], r: 1, p: "7 > 9 já é false. No and, um lado falso decide tudo." },
+    { q: "A condição !(p || q), escrita em Java, fica assim no Portugol:", o: ["not p or q","not (p and q)","not (p or q)","(p or q)"], r: 2, p: "! é not e || é or. Os parênteses continuam no lugar." },
+    { q: "Qual condição está escrita certo no VisuAlg?", o: ["idade >= 16 e nota > 6","(idade >= 16) and (nota > 6)","(idade >= 16) && (nota > 6)","(idade >= 16) e (nota > 6)"], r: 3, p: "No VisuAlg o and se chama e, e cada comparação fica entre parênteses." },
+    { q: "Quando A or B é false?", o: ["Quando os dois são false","Quando um deles é false","Quando os dois são true","Nunca"], r: 0, p: "Basta um true para o or ser true. Só dá false com os dois false." }] },
 
-{ n: 8, tit: "Decisão: Se-Então-Senão", sub: "O fluxo escolhe um caminho", par: "maior", parIn: [[9,4],[3,3]],
+{ n: 6, tit: "Decisão: Se-Então-Senão", sub: "O fluxo escolhe um caminho", par: "maior", parIn: [[9,4],[3,3]],
   obs: "Rode \"Desconto acima de 100\" com 150 e depois com 80. Observe a bolinha virar à direita no verdadeiro e seguir reto no falso.",
   alg: {
     desconto: { t: "Desconto acima de 100", in: [150], c: `Início
@@ -267,6 +249,7 @@ Fim` } },
   m ← (n1 + n2) / 2
 
 Fim` },
+
   exs: [
     { k: 2, n: 1, e: "Leia um número e mostre \"Negativo\" só se ele for menor que zero.", te: [[[-3],["Negativo"]],[[5],[]]], x: 1 },
     { k: 3, n: 1, e: "(Livro 3.12) Leia dois números e mostre o menor.", te: [[[4,9],[4]],[[9,4],[4]]] },
@@ -284,9 +267,30 @@ Fim` },
     { k: 17, n: 3, e: "Um estacionamento cobra R$ 10,00 pelas 3 primeiras horas e R$ 2,00 por hora extra. Leia as horas (inteiro) e mostre o valor.", te: [[[5],[14]],[[2],[10]]] },
     { k: 18, n: 3, e: "Leia A e B e mostre A dividido por B. Se B for zero, mostre 'Erro' em vez de calcular.", te: [[[10,2],[5]],[[1,0],["Erro"]]], x: 1 },
     { k: 19, n: 3, e: "Leia três números e mostre o menor, usando só Se-Então (sem Senão).", te: [[[3,9,5],[3]],[[9,2,5],[2]],[[9,5,1],[1]]] },
-    { k: 20, n: 3, e: "Uma empresa cobra R$ 0,90 por kWh, mas o mínimo cobrado é 30 kWh. Leia o consumo e mostre o valor (preço fictício).", te: [[[20],[27]],[[100],[90]]] }] },
+    { k: 20, n: 3, e: "Uma empresa cobra R$ 0,90 por kWh, mas o mínimo cobrado é 30 kWh. Leia o consumo e mostre o valor (preço fictício).", te: [[[20],[27]],[[100],[90]]] }],
+  qz: [
+    { q: "O que é exibido?", o: ["Maior","Não passou","Nada","Maior e Não passou"], r: 1, p: "10 > 10 é false, porque os dois são iguais. O fluxo vai para o Senão.", c: `Início
+  x ← 10
+  Se x > 10 Então
+    Exibir('Maior')
+  Senão
+    Exibir('Não passou')
+  Fim Se
+Fim` },
+    { q: "O que é exibido?", o: ["Par","Grande","Nada","Par Grande"], r: 3, p: "São dois Se separados. Cada um testa a sua condição, e as duas são true.", c: `Início
+  n ← 8
+  Se n mod 2 = 0 Então
+    Exibir('Par')
+  Fim Se
+  Se n > 5 Então
+    Exibir('Grande')
+  Fim Se
+Fim` },
+    { q: "Em um Se sem Senão, o que acontece quando a condição é false?", o: ["O bloco é pulado e o algoritmo continua","O algoritmo termina","Dá erro","O bloco executa uma vez"], r: 0, p: "O fluxo vai direto para depois do Fim Se." },
+    { q: "O frete é grátis para compras a partir de R$ 200, incluindo 200. Qual é a condição certa?", o: ["total > 200","total < 200","total >= 200","total = 200"], r: 2, p: "A partir de 200 inclui o próprio 200. É um erro de fronteira comum." },
+    { q: "No VisuAlg, que palavra fecha o se?", o: ["fim se","fimse","senao","fimalgoritmo"], r: 1, p: "É uma palavra só, sem espaço." }] },
 
-{ n: 9, tit: "Decisões encadeadas", sub: "Um Se dentro do outro", par: "sinal", parIn: [[5],[-2]],
+{ n: 7, tit: "Decisões encadeadas", sub: "Um Se dentro do outro", par: "sinal", parIn: [[5],[-2]],
   obs: "Rode a equação do 2º grau com (1, −5, 6), (0, 2, 1) e (1, 2, 5). São três caminhos diferentes no mesmo fluxograma.",
   alg: {
     sinal: { t: "Positivo, negativo ou zero", in: [0], c: `Início
@@ -333,13 +337,14 @@ Fim` } },
   Ler(a, b, c)
 
 Fim` },
+
   exs: [
     { k: 3, n: 1, e: "Leia dois números e compare o primeiro com o segundo. Mostre 'Maior', 'Menor' ou 'Igual'.", te: [[[5,3],["Maior"]],[[2,3],["Menor"]],[[3,3],["Igual"]]], x: 1 },
     { k: 5, n: 1, e: "Leia a idade e classifique: menos de 12, 'Criança'; de 12 a 17, 'Adolescente'; 18 ou mais, 'Adulto'.", te: [[[5],["Criança"]],[[12],["Adolescente"]],[[18],["Adulto"]]], x: 1 },
     { k: 6, n: 1, e: "Leia a temperatura da água em °C: até 0, 'Gelo'; abaixo de 100, 'Líquida'; 100 ou mais, 'Vapor'.", te: [[[0],["Gelo"]],[[50],["Líquida"]],[[100],["Vapor"]]], x: 1 },
     { k: 7, n: 2, e: "Leia a média do aluno e mostre: 6 ou mais, 'Aprovado'; de 4 a menos de 6, 'Recuperação'; abaixo de 4, 'Reprovado'.", te: [[[6],["Aprovado"]],[[5.9],["Recuperação"]],[[2],["Reprovado"]]], x: 1 },
     { k: 8, n: 2, e: "Leia três números e mostre o maior.", te: [[[3,9,5],[9]],[[9,3,5],[9]],[[3,5,9],[9]]] },
-    { k: 9, n: 2, e: "Leia três lados. Se não formarem um triângulo (encontro 7), mostre 'Não é triângulo'. Se formarem, mostre 'Equilátero', 'Isósceles' ou 'Escaleno'.", te: [[[1,2,9],["Não é triângulo"]],[[3,4,5],["Escaleno"]],[[5,5,5],["Equilátero"]],[[5,5,3],["Isósceles"]]], x: 1 },
+    { k: 9, n: 2, e: "Leia três lados. Se não formarem um triângulo (encontro 5), mostre 'Não é triângulo'. Se formarem, mostre 'Equilátero', 'Isósceles' ou 'Escaleno'.", te: [[[1,2,9],["Não é triângulo"]],[[3,4,5],["Escaleno"]],[[5,5,5],["Equilátero"]],[[5,5,3],["Isósceles"]]], x: 1 },
     { k: 10, n: 2, e: "Leia a nota e mostre o conceito: 9 ou mais, A; 7 ou mais, B; 5 ou mais, C; abaixo disso, D.", te: [[[9],["A"]],[[7],["B"]],[[5],["C"]],[[4.9],["D"]]], x: 1 },
     { k: 11, n: 2, e: "O frete custa 10 até 1 kg, 20 até 5 kg e 35 acima disso. Leia o peso e mostre o valor.", te: [[[1],[10]],[[5],[20]],[[6],[35]]] },
     { k: 12, n: 2, e: "(Livro 3.43) Leia três números e mostre-os em ordem crescente. Dica: troque vizinhos fora de ordem.", te: [[[3,1,2],[1,2,3]],[[3,2,1],[1,2,3]],[[1,2,3],[1,2,3]]] },
@@ -350,9 +355,11 @@ Fim` },
     { k: 17, n: 3, e: "(Livro 3.38) A tensão em uma barra cilíndrica é S = 4Q / (π D²) * n. Se D > 100, n = 2; se D < 50, n = 6; senão, n = 4. Leia D e Q e mostre S.", te: [[[60,9000],[12.7324]]] },
     { k: 18, n: 3, e: "Imposto por partes (valores fictícios): até 1000 não paga; de 1000 a 3000 paga 10% só do que passa de 1000; acima de 3000 paga 200 mais 20% do que passa de 3000. Leia a renda e mostre o imposto.", te: [[[800],[0]],[[2000],[100]],[[3000],[200]],[[4000],[400]]] },
     { k: 19, n: 3, e: "Considere que todo mês tem 30 dias. Leia dia e mês e mostre o dia e o mês de amanhã.", te: [[[10,4],[11,4]],[[30,4],[1,5]],[[30,12],[1,1]]] },
-    { k: 20, n: 3, e: "Leia três lados quaisquer. Mostre 'Sim' se formarem um triângulo retângulo, qualquer que seja a ordem dos lados. Senão, 'Não'.", te: [[[3,4,5],["Sim"]],[[5,3,4],["Sim"]],[[4,5,6],["Não"]]], x: 1 }] },
+    { k: 20, n: 3, e: "Leia três lados quaisquer. Mostre 'Sim' se formarem um triângulo retângulo, qualquer que seja a ordem dos lados. Senão, 'Não'.", te: [[[3,4,5],["Sim"]],[[5,3,4],["Sim"]],[[4,5,6],["Não"]]], x: 1 },
+    { k: 21, n: 4, e: "Para quem sabe ler e escrever, o voto é opcional aos 16 e 17 anos e a partir dos 70, e obrigatório dos 18 aos 69. Leia a idade e mostre 'Não vota', 'Opcional' ou 'Obrigatório'.", te: [[[17],["Opcional"]],[[15],["Não vota"]],[[18],["Obrigatório"]],[[69],["Obrigatório"]],[[70],["Opcional"]]], x: 1 },
+    { k: 22, n: 4, e: "Leia um inteiro diferente de zero e mostre duas respostas: 'Par' ou 'Ímpar' e depois 'Positivo' ou 'Negativo'. Uma decisão não depende da outra: elas ficam dentro ou fora uma da outra?", te: [[[4],["Par","Positivo"]],[[-3],["Ímpar","Negativo"]],[[-8],["Par","Negativo"]]], x: 1 }] },
 
-{ n: 10, tit: "Múltipla escolha: Caso", sub: "Um valor, vários caminhos", par: "dia", parIn: [[2],[4],[9]],
+{ n: 8, tit: "Caso e teste de mesa", sub: "Um menu de caminhos e como conferir cada um", par: "dia", parIn: [[2],[4],[9]],
   obs: "Na calculadora, mude o operador e veja a bolinha escolher outra coluna. Depois digite um operador que não existe, como %.",
   alg: {
     dia: { t: "Turno do laboratório", in: [3], c: `Início
@@ -383,38 +390,7 @@ Fim` },
     r ← 0
   Fim Caso
   Exibir(r)
-Fim` } },
-  des: { t: "Quantos dias tem o mês?", e: "Leia o número do mês (1 a 12) e mostre quantos dias ele tem. Considere fevereiro com 28. Dica: só 2, 4, 6, 9 e 11 fogem dos 31.", te: [[[2],[28]],[[4],[30]],[[11],[30]],[[12],[31]],[[7],[31]]], base: `Início
-  Ler(mes)
-  Caso mes Seja
-    2:
-      d ← 28
-
-  Senão
-    d ← 31
-  Fim Caso
-  Exibir(d)
 Fim` },
-  exs: [
-    { k: 3, n: 1, e: "Leia um código e mostre a direção: 1 'Norte', 2 'Sul', 3 'Leste', 4 'Oeste'. Outro código: 'Inválido'.", te: [[[1],["Norte"]],[[4],["Oeste"]],[[7],["Inválido"]]], x: 1 },
-    { k: 4, n: 1, e: "Leia uma letra minúscula e mostre 'Vogal' ou 'Consoante'.", te: [[["a"],["Vogal"]],[["u"],["Vogal"]],[["b"],["Consoante"]]], x: 1 },
-    { k: 6, n: 1, e: "Leia a cor do semáforo: 1 'Pare', 2 'Atenção', 3 'Siga'. Outro valor: 'Defeito'.", te: [[[1],["Pare"]],[[3],["Siga"]],[[0],["Defeito"]]], x: 1 },
-    { k: 7, n: 2, e: "Leia o código da bebida (1 água R$ 3, 2 suco R$ 7, 3 refrigerante R$ 6) e mostre o preço. Outro código: \"Inválido\".", te: [[[2],[7]],[[9],["Inválido"]]], x: 1 },
-    { k: 9, n: 2, e: "Reescreva o turno do laboratório usando Se encadeado.", te: [[[3],["Terça"]],[[6],["livre"]]] },
-    { k: 10, n: 2, e: "Leia o preço e o código do cupom: 1 dá 10% de desconto, 2 dá 20% e 3 dá 30%. Outro código não dá desconto. Mostre o preço final.", te: [[[100,2],[80]],[[50,1],[45]],[[100,9],[100]]] },
-    { k: 11, n: 2, e: "Conversor: leia a opção e o valor. 1 converte km em metros, 2 converte metros em cm e 3 converte kg em gramas. Mostre o resultado.", te: [[[1,2],[2000]],[[2,3],[300]],[[3,1.5],[1500]]] },
-    { k: 12, n: 2, e: "Leia a figura: 1 quadrado, 2 retângulo, 3 triângulo. Depois leia só as medidas necessárias (lado, ou base e altura) e mostre a área.", te: [[[1,5],[25]],[[2,4,3],[12]],[[3,4,3],[6]]] },
-    { k: 13, n: 2, e: "Leia um algarismo de 0 a 5 e mostre por extenso. Outro valor: 'Fora'.", te: [[[3],["três"]],[[0],["zero"]],[[8],["Fora"]]], x: 1 },
-    { k: 14, n: 2, e: "Lanchonete: 1 custa 15, 2 custa 20 e 3 custa 8. Leia o código e a quantidade e mostre o total. Código errado: 0.", te: [[[2,3],[60]],[[3,2],[16]],[[9,1],[0]]] },
-    { k: 15, n: 2, e: "Leia o mês (1 a 12) e mostre em que trimestre ele está, como em '2º trimestre'. Dica: a expressão do Caso pode ser (mes - 1) div 3.", te: [[[5],["2º trimestre"]],[[12],["4º trimestre"]],[[1],["1º trimestre"]]], x: 1 },
-    { k: 17, n: 3, e: "Pedra, papel e tesoura: leia a jogada de A e de B (1 pedra, 2 papel, 3 tesoura) e mostre 'A venceu', 'B venceu' ou 'Empate'. Dica: (a - b + 3) mod 3 dá 0 no empate, 1 se A vence e 2 se B vence.", te: [[[2,1],["A venceu"]],[[1,3],["A venceu"]],[[1,2],["B venceu"]],[[3,3],["Empate"]]], x: 1 },
-    { k: 18, n: 3, e: "Rodízio: finais de placa 1 e 2 param na 'Segunda', 3 e 4 na 'Terça', 5 e 6 na 'Quarta', 7 e 8 na 'Quinta', 9 e 0 na 'Sexta'. Leia o final e mostre o dia usando só cinco opções no Caso.", te: [[[1],["Segunda"]],[[4],["Terça"]],[[0],["Sexta"]]], x: 1 },
-    { k: 19, n: 3, e: "Calculadora segura: leia A, o operador e B. Faça +, -, * e /. Na divisão por zero, mostre 'Erro'.", te: [[[5,"/",0],["Erro"]],[[6,"/",3],[2]],[[2,"+",2],[4]]], x: 1 },
-    { k: 20, n: 3, e: "Leia o mês e o ano e mostre quantos dias o mês tem, considerando anos bissextos (encontro 7).", te: [[[2,2024],[29]],[[2,2023],[28]],[[2,1900],[28]],[[4,2023],[30]],[[1,2023],[31]]] }] },
-
-{ n: 11, tit: "Teste de mesa e avaliação 1", sub: "Simular, achar o erro e corrigir", par: "media", parIn: [[2,3]],
-  obs: "Abra a aba Teste de mesa no laboratório: ela é preenchida sozinha. Faça primeiro no caderno e depois compare linha por linha.",
-  alg: {
     media: { t: "Média e situação", in: [5,7], c: `Início
   Ler(n1, n2)
   m ← (n1 + n2) / 2
@@ -438,49 +414,42 @@ Fim` },
   Fim Se
   Exibir(frete)
 Fim` } },
-  des: { t: "Conserte o caixa", e: "O algoritmo deveria mostrar o MENOR de dois preços, mas erra. Corrija para passar em todos os testes.", te: [[[10,20],[10]],[[20,10],[10]],[[5,5],[5]]], base: `Início
-  Ler(p1, p2)
-  Se p1 > p2 Então
-    menor ← p1
+  des: { t: "Quantos dias tem o mês?", e: "Leia o número do mês (1 a 12) e mostre quantos dias ele tem. Considere fevereiro com 28. Dica: só 2, 4, 6, 9 e 11 fogem dos 31.", te: [[[2],[28]],[[4],[30]],[[11],[30]],[[12],[31]],[[7],[31]]], base: `Início
+  Ler(mes)
+  Caso mes Seja
+    2:
+      d ← 28
+
   Senão
-    menor ← p1
-  Fim Se
-  Exibir(menor)
+    d ← 31
+  Fim Caso
+  Exibir(d)
 Fim` },
+
   exs: [
-    { k: 6, n: 1, e: "Este algoritmo deveria calcular a área do triângulo. Corrija.", te: [[[6,4],[12]],[[5,2],[5]]], b: `Início
-  Ler(b, h)
-  area ← b * h
-  Exibir(area)
-Fim` },
-    { k: 9, n: 2, e: "Questão modelo: escreva o algoritmo que lê o consumo de luz em kWh e mostra o valor: até 100 kWh, R$ 0,80 por kWh; acima disso, R$ 1,00 por kWh sobre todo o consumo.", te: [[[100],[80]],[[150],[150]]] },
-    { k: 10, n: 2, e: "Este algoritmo deveria mostrar a média de três notas. Corrija.", te: [[[3,6,9],[6]],[[10,10,10],[10]]], b: `Início
+    { k: 3, n: 1, e: "Leia um código e mostre a direção: 1 'Norte', 2 'Sul', 3 'Leste', 4 'Oeste'. Outro código: 'Inválido'.", te: [[[1],["Norte"]],[[4],["Oeste"]],[[7],["Inválido"]]], x: 1 },
+    { k: 5, n: 1, e: "Leia a cor do semáforo: 1 'Pare', 2 'Atenção', 3 'Siga'. Outro valor: 'Defeito'.", te: [[[1],["Pare"]],[[3],["Siga"]],[[0],["Defeito"]]], x: 1 },
+    { k: 8, n: 2, e: "Leia o código da bebida (1 água R$ 3, 2 suco R$ 7, 3 refrigerante R$ 6) e mostre o preço. Outro código: \"Inválido\".", te: [[[2],[7]],[[9],["Inválido"]]], x: 1 },
+    { k: 9, n: 2, e: "Leia o preço e o código do cupom: 1 dá 10% de desconto, 2 dá 20% e 3 dá 30%. Outro código não dá desconto. Mostre o preço final.", te: [[[100,2],[80]],[[50,1],[45]],[[100,9],[100]]] },
+    { k: 10, n: 2, e: "Leia a figura: 1 quadrado, 2 retângulo, 3 triângulo. Depois leia só as medidas necessárias (lado, ou base e altura) e mostre a área.", te: [[[1,5],[25]],[[2,4,3],[12]],[[3,4,3],[6]]] },
+    { k: 11, n: 2, e: "Lanchonete: 1 custa 15, 2 custa 20 e 3 custa 8. Leia o código e a quantidade e mostre o total. Código errado: 0.", te: [[[2,3],[60]],[[3,2],[16]],[[9,1],[0]]] },
+    { k: 12, n: 2, e: "Leia o mês (1 a 12) e mostre em que trimestre ele está, como em '2º trimestre'. Dica: a expressão do Caso pode ser (mes - 1) div 3.", te: [[[5],["2º trimestre"]],[[12],["4º trimestre"]],[[1],["1º trimestre"]]], x: 1 },
+    { k: 14, n: 2, e: "Este algoritmo deveria mostrar a média de três notas. Corrija.", te: [[[3,6,9],[6]],[[10,10,10],[10]]], b: `Início
   Ler(a, b, c)
   m ← a + b + c / 3
   Exibir(m)
 Fim` },
-    { k: 11, n: 2, e: "Este algoritmo deveria dizer se o número é 'Par' ou 'Ímpar'. Corrija.", te: [[[4],["Par"]],[[5],["Ímpar"]]], x: 1, b: `Início
-  Ler(n)
-  Se n mod 2 = 1 Então
-    Exibir('Par')
-  Senão
-    Exibir('Ímpar')
-  Fim Se
-Fim` },
-    { k: 12, n: 2, e: "O desconto de 10% vale a partir de 100, incluindo 100. Encontre a falha de fronteira e corrija.", te: [[[100],[90]],[[200],[180]],[[50],[50]]], b: `Início
+    { k: 15, n: 2, e: "O desconto de 10% vale a partir de 100, incluindo 100. Encontre a falha de fronteira e corrija.", te: [[[100],[90]],[[200],[180]],[[50],[50]]], b: `Início
   Ler(t)
   Se t > 100 Então
     t ← t * 0.9
   Fim Se
   Exibir(t)
 Fim` },
-    { k: 15, n: 2, e: "Este algoritmo deveria trocar x e y. Corrija.", te: [[[1,2],[2,1]],[[8,3],[3,8]]], b: `Início
-  Ler(x, y)
-  x ← y
-  y ← x
-  Exibir(x, y)
-Fim` },
-    { k: 17, n: 3, e: "O conceito é A para 9 ou mais, B para 7 ou mais e C para o resto. Aqui ninguém tira A. Corrija.", te: [[[9],["A"]],[[7],["B"]],[[3],["C"]]], x: 1, b: `Início
+    { k: 17, n: 3, e: "Pedra, papel e tesoura: leia a jogada de A e de B (1 pedra, 2 papel, 3 tesoura) e mostre 'A venceu', 'B venceu' ou 'Empate'. Dica: (a - b + 3) mod 3 dá 0 no empate, 1 se A vence e 2 se B vence.", te: [[[2,1],["A venceu"]],[[1,3],["A venceu"]],[[1,2],["B venceu"]],[[3,3],["Empate"]]], x: 1 },
+    { k: 18, n: 3, e: "Calculadora segura: leia A, o operador e B. Faça +, -, * e /. Na divisão por zero, mostre 'Erro'.", te: [[[5,"/",0],["Erro"]],[[6,"/",3],[2]],[[2,"+",2],[4]]], x: 1 },
+    { k: 19, n: 3, e: "Leia o mês e o ano e mostre quantos dias o mês tem, considerando anos bissextos (encontro 5).", te: [[[2,2024],[29]],[[2,2023],[28]],[[2,1900],[28]],[[4,2023],[30]],[[1,2023],[31]]] },
+    { k: 20, n: 3, e: "O conceito é A para 9 ou mais, B para 7 ou mais e C para o resto. Aqui ninguém tira A. Corrija.", te: [[[9],["A"]],[[7],["B"]],[[3],["C"]]], x: 1, b: `Início
   Ler(n)
   Se n >= 7 Então
     Exibir('B')
@@ -492,16 +461,93 @@ Fim` },
     Fim Se
   Fim Se
 Fim` },
-    { k: 18, n: 3, e: "Deveria mostrar 'Fora' se x não está entre 0 e 10, mas sempre diz 'Dentro'. Corrija.", te: [[[-1],["Fora"]],[[11],["Fora"]],[[5],["Dentro"]]], x: 1, b: `Início
-  Ler(x)
-  Se (x < 0) and (x > 10) Então
-    Exibir('Fora')
+    { k: 21, n: 4, e: "Leia o número de lados de um polígono regular e mostre o nome: 3 'Triângulo', 4 'Quadrado', 5 'Pentágono', 6 'Hexágono', 8 'Octógono'. Outro número: 'Outro'.", te: [[[5],["Pentágono"]],[[8],["Octógono"]],[[7],["Outro"]]], x: 1 },
+    { k: 22, n: 4, e: "Leia a sigla de um estado do Sul e mostre a capital: RS 'Porto Alegre', SC 'Florianópolis', PR 'Curitiba'. Outra sigla: 'Fora do Sul'. No laboratório, Caso também compara textos.", te: [[["RS"],["Porto Alegre"]],[["PR"],["Curitiba"]],[["SP"],["Fora do Sul"]]], x: 1 }],
+  qz: [
+    { q: "Para que serve a estrutura Caso?", o: ["Repetir comandos","Escolher os comandos conforme o valor de uma expressão","Criar variáveis","Somar vários números"], r: 1, p: "Caso é uma decisão com várias saídas. Quem repete é Enquanto, Repita e Para." },
+    { q: "O que é exibido?", o: ["Um","Dois","Outro","Nada"], r: 2, p: "7 não combina com nenhuma opção, então vale o Senão.", c: `Início
+  opcao ← 7
+  Caso opcao Seja
+    1:
+      Exibir('Um')
+    2:
+      Exibir('Dois')
   Senão
-    Exibir('Dentro')
-  Fim Se
-Fim` }] },
+    Exibir('Outro')
+  Fim Caso
+Fim` },
+    { q: "O que é exibido?", o: ["Sete","Aprovado","Reprovado","Aprovado e Reprovado"], r: 1, p: "Só a opção 8 é executada. Depois dela, o fluxo vai direto para o Fim Caso.", c: `Início
+  nota ← 8
+  Caso nota Seja
+    7:
+      Exibir('Sete')
+    8:
+      Exibir('Aprovado')
+  Senão
+    Exibir('Reprovado')
+  Fim Caso
+Fim` },
+    { q: "No VisuAlg, que palavra faz o papel do Senão dentro do escolha?", o: ["senao","fimescolha","caso","outrocaso"], r: 3, p: "outrocaso trata os valores que não apareceram em nenhum caso." },
+    { q: "Qual situação combina mais com Caso?", o: ["Menu com opções de 1 a 4","Nota maior ou igual a 7","Idade entre 12 e 18 anos","Temperatura abaixo de zero"], r: 0, p: "Caso compara com valores exatos. Faixas ficam melhores com Se." }] },
 
-{ n: 12, tit: "Repetição: Enquanto-Faça", sub: "O teste vem antes", par: "conta", parIn: [[2]],
+{ n: 9, tit: "Avaliação 1", sub: "Encontros 1 a 8. Revise antes com o quiz", 
+  alg: {
+ },
+
+  exs: [],
+  qz: [
+    { q: "Com a = 100 e b = 50, quanto vale (a / b = 2) or (b - a > 0)?", o: ["true","false","Dá erro"], r: 0, p: "100 / 50 = 2 é true. No or, basta um lado verdadeiro." },
+    { q: "Com x = 7, y = 9 e z = 5, quanto vale (x > y) and not (y > z)?", o: ["true","false","Dá erro"], r: 1, p: "7 > 9 já é false. No and, um lado falso decide tudo." },
+    { q: "A condição !(p || q), escrita em Java, fica assim no Portugol:", o: ["not p or q","not (p and q)","not (p or q)","(p or q)"], r: 2, p: "! é not e || é or. Os parênteses continuam no lugar." },
+    { q: "Qual condição está escrita certo no VisuAlg?", o: ["idade >= 16 e nota > 6","(idade >= 16) and (nota > 6)","(idade >= 16) && (nota > 6)","(idade >= 16) e (nota > 6)"], r: 3, p: "No VisuAlg o and se chama e, e cada comparação fica entre parênteses." },
+    { q: "Quando A or B é false?", o: ["Quando os dois são false","Quando um deles é false","Quando os dois são true","Nunca"], r: 0, p: "Basta um true para o or ser true. Só dá false com os dois false." },
+    { q: "O que é exibido?", o: ["Maior","Não passou","Nada","Maior e Não passou"], r: 1, p: "10 > 10 é false, porque os dois são iguais. O fluxo vai para o Senão.", c: `Início
+  x ← 10
+  Se x > 10 Então
+    Exibir('Maior')
+  Senão
+    Exibir('Não passou')
+  Fim Se
+Fim` },
+    { q: "O que é exibido?", o: ["Par","Grande","Nada","Par Grande"], r: 3, p: "São dois Se separados. Cada um testa a sua condição, e as duas são true.", c: `Início
+  n ← 8
+  Se n mod 2 = 0 Então
+    Exibir('Par')
+  Fim Se
+  Se n > 5 Então
+    Exibir('Grande')
+  Fim Se
+Fim` },
+    { q: "Em um Se sem Senão, o que acontece quando a condição é false?", o: ["O bloco é pulado e o algoritmo continua","O algoritmo termina","Dá erro","O bloco executa uma vez"], r: 0, p: "O fluxo vai direto para depois do Fim Se." },
+    { q: "O frete é grátis para compras a partir de R$ 200, incluindo 200. Qual é a condição certa?", o: ["total > 200","total < 200","total >= 200","total = 200"], r: 2, p: "A partir de 200 inclui o próprio 200. É um erro de fronteira comum." },
+    { q: "No VisuAlg, que palavra fecha o se?", o: ["fim se","fimse","senao","fimalgoritmo"], r: 1, p: "É uma palavra só, sem espaço." },
+    { q: "Para que serve a estrutura Caso?", o: ["Repetir comandos","Escolher os comandos conforme o valor de uma expressão","Criar variáveis","Somar vários números"], r: 1, p: "Caso é uma decisão com várias saídas. Quem repete é Enquanto, Repita e Para." },
+    { q: "O que é exibido?", o: ["Um","Dois","Outro","Nada"], r: 2, p: "7 não combina com nenhuma opção, então vale o Senão.", c: `Início
+  opcao ← 7
+  Caso opcao Seja
+    1:
+      Exibir('Um')
+    2:
+      Exibir('Dois')
+  Senão
+    Exibir('Outro')
+  Fim Caso
+Fim` },
+    { q: "O que é exibido?", o: ["Sete","Aprovado","Reprovado","Aprovado e Reprovado"], r: 1, p: "Só a opção 8 é executada. Depois dela, o fluxo vai direto para o Fim Caso.", c: `Início
+  nota ← 8
+  Caso nota Seja
+    7:
+      Exibir('Sete')
+    8:
+      Exibir('Aprovado')
+  Senão
+    Exibir('Reprovado')
+  Fim Caso
+Fim` },
+    { q: "No VisuAlg, que palavra faz o papel do Senão dentro do escolha?", o: ["senao","fimescolha","caso","outrocaso"], r: 3, p: "outrocaso trata os valores que não apareceram em nenhum caso." },
+    { q: "Qual situação combina mais com Caso?", o: ["Menu com opções de 1 a 4","Nota maior ou igual a 7","Idade entre 12 e 18 anos","Temperatura abaixo de zero"], r: 0, p: "Caso compara com valores exatos. Faixas ficam melhores com Se." }] },
+
+{ n: 10, tit: "Repetição: Enquanto-Faça", sub: "O teste vem antes", par: "conta", parIn: [[2]],
   obs: "Conte quantas voltas a bolinha dá e quantas vezes ela passa pelo losango. Por que o losango é visitado uma vez a mais?",
   alg: {
     conta: { t: "Contar de 1 a N", in: [5], c: `Início
@@ -549,6 +595,7 @@ Fim` } },
   Ler(inicial, final, passo)
 
 Fim` },
+
   exs: [
     { k: 2, n: 1, e: "Mude o algoritmo para mostrar só os números pares de 2 até N.", te: [[[8],[2,4,6,8]]] },
     { k: 3, n: 1, e: "Leia N e mostre a contagem de 0 até N.", te: [[[3],[0,1,2,3]],[[0],[0]]] },
@@ -569,9 +616,43 @@ Fim` },
     { k: 17, n: 3, e: "Uma planta tem 10 cm e cresce 20% por mês. Em quantos meses passa de 25 cm?", te: [[[],[6]]] },
     { k: 18, n: 3, e: "Leia início, fim e passo e faça a contagem para trás. Exemplo: 10, 1, 4 mostra 10, 6, 2.", te: [[[10,1,4],[10,6,2]],[[5,3,1],[5,4,3]]] },
     { k: 19, n: 3, e: "A cidade A tem 80 mil habitantes e cresce 3% ao ano. A cidade B tem 200 mil e cresce 1,5% ao ano. Em quantos anos A alcança ou passa B?", te: [[[],[63]]] },
-    { k: 20, n: 3, e: "Sequência de Collatz: se n é par, divida por 2; se é ímpar, multiplique por 3 e some 1. Leia n e mostre a sequência até chegar a 1, incluindo n.", te: [[[6],[6,3,10,5,16,8,4,2,1]],[[1],[1]]] }] },
+    { k: 20, n: 3, e: "Sequência de Collatz: se n é par, divida por 2; se é ímpar, multiplique por 3 e some 1. Leia n e mostre a sequência até chegar a 1, incluindo n.", te: [[[6],[6,3,10,5,16,8,4,2,1]],[[1],[1]]] },
+    { k: 21, n: 4, e: "Este algoritmo deveria mostrar todos os divisores de N, mas trava no primeiro. Faça o teste de mesa, descubra por quê e corrija.", te: [[[6],[1,2,3,6]],[[7],[1,7]]], b: `Início
+  Ler(N)
+  d ← 1
+  Enquanto d <= N Faça
+    Se N mod d = 0 Então
+      Exibir(d)
+    Senão
+      d ← d + 1
+    Fim Se
+  Fim Enquanto
+Fim` }],
+  qz: [
+    { q: "Quando a condição do Enquanto é testada?", o: ["Só no fim do algoritmo","Depois de cada volta","Antes de cada volta","Uma vez só"], r: 2, p: "Testa, executa, volta e testa de novo." },
+    { q: "O que é exibido?", o: ["1 2","1 2 3","0 1 2","3"], r: 0, p: "Quando x chega a 3, x < 3 é false e a repetição termina.", c: `Início
+  x ← 1
+  Enquanto x < 3 Faça
+    Exibir(x)
+    x ← x + 1
+  Fim Enquanto
+Fim` },
+    { q: "Este algoritmo deveria mostrar 10 números. Quantos ele mostra?", o: ["9","10","12","11"], r: 3, p: "De 0 até 10 são 11 números. Para mostrar 10, comece em 1 ou use n < 10.", c: `Início
+  n ← 0
+  Enquanto n <= 10 Faça
+    Exibir(n)
+    n ← n + 1
+  Fim Enquanto
+Fim` },
+    { q: "Por que este algoritmo não termina?", o: ["n começa com o valor errado","Falta mudar n dentro do bloco","A condição devia usar =","Falta um Senão"], r: 1, p: "n vale 1 para sempre, então n <= 5 nunca vira false. Falta n ← n + 1.", c: `Início
+  n ← 1
+  Enquanto n <= 5 Faça
+    Exibir(n)
+  Fim Enquanto
+Fim` },
+    { q: "Se a condição já começa falsa, quantas vezes o bloco do Enquanto executa?", o: ["Nenhuma","Uma","Duas","Infinitas"], r: 0, p: "O teste vem antes do bloco." }] },
 
-{ n: 13, tit: "Contadores e acumuladores", sub: "Somar, contar e tirar média em uma repetição", par: "mdc", parIn: [[12,9]],
+{ n: 11, tit: "Contadores e acumuladores", sub: "Somar, contar e tirar média em uma repetição", par: "mdc", parIn: [[12,9]],
   obs: "Na média das temperaturas, olhe só para a caixa S e diga o próximo valor antes de ele aparecer.",
   alg: {
     temps: { t: "Média de N temperaturas", in: [3,10,11,12], c: `Início
@@ -616,6 +697,7 @@ Fim` } },
 
   Exibir(neg)
 Fim` },
+
   exs: [
     { k: 3, n: 1, e: "Leia N e mostre a soma 1 + 2 + … + N.", te: [[[4],[10]],[[10],[55]]] },
     { k: 4, n: 1, e: "Leia N e depois N números. Mostre a soma.", te: [[[3,1,2,3],[6]],[[2,10,-4],[6]]] },
@@ -634,7 +716,7 @@ Fim` },
     { k: 19, n: 3, e: "(Adaptado do livro 4.6) Leia N e depois N votos: 1 e 2 são candidatos e 0 é branco. Mostre os votos do 1, do 2 e os brancos, nessa ordem.", te: [[[5,1,2,1,0,1],[3,1,1]],[[2,0,0],[0,0,2]]] },
     { k: 20, n: 3, e: "(Adaptado do livro 3.27) Leia N e depois N números diferentes de zero. Mostre a soma dos inversos. O inverso de x é 1/x.", te: [[[3,1,2,4],[1.75]],[[2,2,2],[1]]] }] },
 
-{ n: 14, tit: "Repetição: Repita-Até", sub: "Primeiro faz, depois testa", par: "inverte", parIn: [[730]],
+{ n: 12, tit: "Repetição: Repita-Até", sub: "Primeiro faz, depois testa", par: "inverte", parIn: [[730]],
   obs: "Rode \"Só aceita nota de 0 a 10\" com 15, −2 e 8. Compare o desenho com o do Enquanto: onde está o losango agora?",
   alg: {
     valida: { t: "Só aceita nota de 0 a 10", in: [15,-2,8], c: `Início
@@ -669,6 +751,7 @@ Fim` } },
   Até
   Exibir(total)
 Fim` },
+
   exs: [
     { k: 2, n: 1, e: "Escreva com Repita-Até a contagem de 1 a 5.", te: [[[],[1,2,3,4,5]]] },
     { k: 3, n: 1, e: "Leia números até digitarem 0. Mostre quantos foram lidos, sem contar o 0.", te: [[[5,8,0],[2]],[[0],[0]]] },
@@ -685,9 +768,28 @@ Fim` },
     { k: 17, n: 3, e: "(Livro 3.25) Um palíndromo é igual lido ao contrário, como 34543. Leia um número e mostre 'Palíndromo' ou 'Comum'.", te: [[[34543],["Palíndromo"]],[[123],["Comum"]]], x: 1 },
     { k: 18, n: 3, e: "Jogo: o número secreto é 37. Leia palpites. Se o palpite for menor que 37, mostre 'Maior'; se for maior, mostre 'Menor'; ao acertar, mostre 'Acertou' e termine.", te: [[[50,20,37],["Menor","Maior","Acertou"]],[[37],["Acertou"]]], x: 1 },
     { k: 19, n: 3, e: "Leia um inteiro positivo e mostre quantos algarismos zero ele tem.", te: [[[10203],[2]],[[55],[0]]] },
-    { k: 20, n: 3, e: "A senha é 2026 e há no máximo 3 tentativas. Mostre 'Liberado' ao acertar ou 'Bloqueado' depois de 3 erros.", te: [[[1,2,3],["Bloqueado"]],[[1,2026],["Liberado"]],[[1,2,2026],["Liberado"]]], x: 1 }] },
+    { k: 20, n: 3, e: "A senha é 2026 e há no máximo 3 tentativas. Mostre 'Liberado' ao acertar ou 'Bloqueado' depois de 3 erros.", te: [[[1,2,3],["Bloqueado"]],[[1,2026],["Liberado"]],[[1,2,2026],["Liberado"]]], x: 1 },
+    { k: 21, n: 4, e: "Leia números e vá somando até o total passar de 100. Mostre quantos números foram lidos.", te: [[[50,30,25],[3]],[[101],[1]],[[60,40,1],[3]]] }],
+  qz: [
+    { q: "No mínimo, quantas vezes o bloco do Repita-Até executa?", o: ["Nenhuma","Duas","Uma","Depende da condição"], r: 2, p: "O teste só vem depois do bloco, então a primeira volta sempre acontece." },
+    { q: "O que é exibido?", o: ["1 2 3","1 2","1 2 3 4","3"], r: 0, p: "Depois de mostrar 3, n vira 4 e n > 3 é true: termina.", c: `Início
+  n ← 1
+  Repita
+    Exibir(n)
+    n ← n + 1
+  Até n > 3
+Fim` },
+    { q: "O que é exibido?", o: ["2 3","2 3 4 5","3 4 5","2 3 4"], r: 3, p: "Quando x vira 5, o Até encerra antes de mostrar o 5.", c: `Início
+  x ← 2
+  Repita
+    Exibir(x)
+    x ← x + 1
+  Até x = 5
+Fim` },
+    { q: "O Repita-Até termina quando a condição é:", o: ["false","true","Testada duas vezes","Igual a zero"], r: 1, p: "O Até diz quando parar. É o contrário do Enquanto." },
+    { q: "A senha certa é 1234. O que vai depois do Até para insistir até a pessoa acertar?", o: ["senha <> 1234","senha > 1234","senha = 1234","senha ← 1234"], r: 2, p: "Queremos parar quando a senha estiver certa." }] },
 
-{ n: 15, tit: "Repetição: Para-Até-Faça", sub: "Quando já se sabe quantas vezes", par: "fatorial", parIn: [[3]],
+{ n: 13, tit: "Repetição: Para-Até-Faça", sub: "Quando já se sabe quantas vezes", par: "fatorial", parIn: [[3]],
   obs: "Em \"Repetição dentro de repetição\", observe a caixa j voltar para 1 toda vez que i avança.",
   alg: {
     soma: { t: "Somar N valores digitados", in: [4,5,10,3,2], c: `Início
@@ -725,6 +827,7 @@ Fim` } },
 
   Exibir(p)
 Fim` },
+
   exs: [
     { k: 2, n: 1, e: "(Livro 3.32) Leia N e calcule 1 + 2 + 3 + … + N.", te: [[[100],[5050]],[[5],[15]]] },
     { k: 3, n: 1, e: "Leia N e mostre de 1 a N com Para-Até-Faça.", te: [[[4],[1,2,3,4]],[[1],[1]]] },
@@ -743,9 +846,103 @@ Fim` },
     { k: 17, n: 3, e: "(Livro 3.44) Leia n e mostre o termo n da sequência de Fibonacci: f0 = 0, f1 = 1, e cada termo é a soma dos dois anteriores.", te: [[[10],[55]],[[0],[0]],[[1],[1]]] },
     { k: 18, n: 3, e: "Leia N e mostre todos os números primos de 2 até N.", te: [[[10],[2,3,5,7]],[[2],[2]]] },
     { k: 19, n: 3, e: "(Adaptado do livro 4.10) Um número é perfeito quando é igual à soma dos seus divisores menores que ele. Leia um inteiro maior que 1 e mostre 'Sim' ou 'Não'.", te: [[[6],["Sim"]],[[8],["Não"]],[[28],["Sim"]]], x: 1 },
-    { k: 20, n: 3, e: "Leia N e mostre um triângulo de números: 1; depois 1 2; depois 1 2 3; até a linha N. Cada número pode ficar em uma linha da saída.", te: [[[3],[1,1,2,1,2,3]],[[1],[1]]] }] },
+    { k: 20, n: 3, e: "Leia N e mostre um triângulo de números: 1; depois 1 2; depois 1 2 3; até a linha N. Cada número pode ficar em uma linha da saída.", te: [[[3],[1,1,2,1,2,3]],[[1],[1]]] },
+    { k: 21, n: 4, e: "Leia N e mostre, nesta ordem, a soma dos pares e a soma dos ímpares de 1 até N. Use dois acumuladores na mesma repetição.", te: [[[5],[6,9]],[[10],[30,25]],[[1],[0,1]]] }],
+  qz: [
+    { q: "Quantas vezes a palavra Olá aparece?", o: ["4","6","2","5"], r: 3, p: "i passa por 2, 3, 4, 5 e 6. A conta é 6 - 2 + 1.", c: `Início
+  Para i ← 2 Até 6 Faça
+    Exibir('Olá')
+  Fim Para
+Fim` },
+    { q: "O que é exibido?", o: ["4","10","15","6"], r: 1, p: "1 + 2 + 3 + 4 = 10.", c: `Início
+  soma ← 0
+  Para i ← 1 Até 4 Faça
+    soma ← soma + i
+  Fim Para
+  Exibir(soma)
+Fim` },
+    { q: "O que é exibido?", o: ["Ímpar Par Ímpar","Par Ímpar Par","Ímpar Ímpar Par","Par"], r: 0, p: "1 é ímpar, 2 é par e 3 é ímpar.", c: `Início
+  Para i ← 1 Até 3 Faça
+    Se i mod 2 = 0 Então
+      Exibir('Par')
+    Senão
+      Exibir('Ímpar')
+    Fim Se
+  Fim Para
+Fim` },
+    { q: "No VisuAlg, quantas vezes executa o bloco de: para i de 1 ate 10 passo -1 faca?", o: ["10","Infinitas","Nenhuma","Uma"], r: 2, p: "Com passo negativo, o início precisa ser maior que o fim. Como 1 é menor que 10, o bloco é pulado. Para contar para trás: de 10 ate 1 passo -1." },
+    { q: "Você vai ler exatamente 8 notas. Qual estrutura combina mais?", o: ["Para-Até-Faça","Enquanto-Faça","Repita-Até","Caso"], r: 0, p: "O número de voltas já é conhecido." }] },
 
-{ n: 16, tit: "Vetores", sub: "Uma variável com várias posições", par: "lermostrar", parIn: [[2,5,6]],
+{ n: 14, tit: "Avaliação 2", sub: "Encontros 10 a 13. Revise antes com o quiz", 
+  alg: {
+ },
+
+  exs: [],
+  qz: [
+    { q: "Quando a condição do Enquanto é testada?", o: ["Só no fim do algoritmo","Depois de cada volta","Antes de cada volta","Uma vez só"], r: 2, p: "Testa, executa, volta e testa de novo." },
+    { q: "O que é exibido?", o: ["1 2","1 2 3","0 1 2","3"], r: 0, p: "Quando x chega a 3, x < 3 é false e a repetição termina.", c: `Início
+  x ← 1
+  Enquanto x < 3 Faça
+    Exibir(x)
+    x ← x + 1
+  Fim Enquanto
+Fim` },
+    { q: "Este algoritmo deveria mostrar 10 números. Quantos ele mostra?", o: ["9","10","12","11"], r: 3, p: "De 0 até 10 são 11 números. Para mostrar 10, comece em 1 ou use n < 10.", c: `Início
+  n ← 0
+  Enquanto n <= 10 Faça
+    Exibir(n)
+    n ← n + 1
+  Fim Enquanto
+Fim` },
+    { q: "Por que este algoritmo não termina?", o: ["n começa com o valor errado","Falta mudar n dentro do bloco","A condição devia usar =","Falta um Senão"], r: 1, p: "n vale 1 para sempre, então n <= 5 nunca vira false. Falta n ← n + 1.", c: `Início
+  n ← 1
+  Enquanto n <= 5 Faça
+    Exibir(n)
+  Fim Enquanto
+Fim` },
+    { q: "Se a condição já começa falsa, quantas vezes o bloco do Enquanto executa?", o: ["Nenhuma","Uma","Duas","Infinitas"], r: 0, p: "O teste vem antes do bloco." },
+    { q: "No mínimo, quantas vezes o bloco do Repita-Até executa?", o: ["Nenhuma","Duas","Uma","Depende da condição"], r: 2, p: "O teste só vem depois do bloco, então a primeira volta sempre acontece." },
+    { q: "O que é exibido?", o: ["1 2 3","1 2","1 2 3 4","3"], r: 0, p: "Depois de mostrar 3, n vira 4 e n > 3 é true: termina.", c: `Início
+  n ← 1
+  Repita
+    Exibir(n)
+    n ← n + 1
+  Até n > 3
+Fim` },
+    { q: "O que é exibido?", o: ["2 3","2 3 4 5","3 4 5","2 3 4"], r: 3, p: "Quando x vira 5, o Até encerra antes de mostrar o 5.", c: `Início
+  x ← 2
+  Repita
+    Exibir(x)
+    x ← x + 1
+  Até x = 5
+Fim` },
+    { q: "O Repita-Até termina quando a condição é:", o: ["false","true","Testada duas vezes","Igual a zero"], r: 1, p: "O Até diz quando parar. É o contrário do Enquanto." },
+    { q: "A senha certa é 1234. O que vai depois do Até para insistir até a pessoa acertar?", o: ["senha <> 1234","senha > 1234","senha = 1234","senha ← 1234"], r: 2, p: "Queremos parar quando a senha estiver certa." },
+    { q: "Quantas vezes a palavra Olá aparece?", o: ["4","6","2","5"], r: 3, p: "i passa por 2, 3, 4, 5 e 6. A conta é 6 - 2 + 1.", c: `Início
+  Para i ← 2 Até 6 Faça
+    Exibir('Olá')
+  Fim Para
+Fim` },
+    { q: "O que é exibido?", o: ["4","10","15","6"], r: 1, p: "1 + 2 + 3 + 4 = 10.", c: `Início
+  soma ← 0
+  Para i ← 1 Até 4 Faça
+    soma ← soma + i
+  Fim Para
+  Exibir(soma)
+Fim` },
+    { q: "O que é exibido?", o: ["Ímpar Par Ímpar","Par Ímpar Par","Ímpar Ímpar Par","Par"], r: 0, p: "1 é ímpar, 2 é par e 3 é ímpar.", c: `Início
+  Para i ← 1 Até 3 Faça
+    Se i mod 2 = 0 Então
+      Exibir('Par')
+    Senão
+      Exibir('Ímpar')
+    Fim Se
+  Fim Para
+Fim` },
+    { q: "No VisuAlg, quantas vezes executa o bloco de: para i de 1 ate 10 passo -1 faca?", o: ["10","Infinitas","Nenhuma","Uma"], r: 2, p: "Com passo negativo, o início precisa ser maior que o fim. Como 1 é menor que 10, o bloco é pulado. Para contar para trás: de 10 ate 1 passo -1." },
+    { q: "Você vai ler exatamente 8 notas. Qual estrutura combina mais?", o: ["Para-Até-Faça","Enquanto-Faça","Repita-Até","Caso"], r: 0, p: "O número de voltas já é conhecido." }] },
+
+{ n: 15, tit: "Vetores", sub: "Muitos valores com um nome só", par: "lermostrar", parIn: [[2,5,6]],
   obs: "Em \"Ler e mostrar\", siga a luz sobre a fila de caixas: amarelo é leitura, verde é gravação. Depois digite sala 9 em \"Alunos na sala\".",
   alg: {
     oper: { t: "Operações com posições", in: [], c: `Início
@@ -781,35 +978,7 @@ Fim` },
   Para i ← 1 Até N Faça
     Exibir(V[N + 1 - i])
   Fim Para
-Fim` } },
-  des: { t: "Só as posições pares", e: "(Livro 5.8) Leia N e um vetor de N números. Mostre a soma dos valores que estão em posições de índice par.", te: [[[5,1,20,3,40,5],[60]],[[2,7,8],[8]],[[1,9],[0]]], base: `Início
-  Ler(N)
-  Para i ← 1 Até N Faça
-    Ler(V[i])
-  Fim Para
-
-  Exibir(S)
 Fim` },
-  exs: [
-    { k: 3, n: 1, e: "Leia 3 números em um vetor e mostre-os na mesma ordem.", te: [[[5,6,7],[5,6,7]],[[0,0,1],[0,0,1]]] },
-    { k: 6, n: 1, e: "Leia N e um vetor de N números. Mostre a soma do primeiro com o último.", te: [[[4,1,2,3,9],[10]],[[2,5,5],[10]]] },
-    { k: 7, n: 2, e: "Leia 5 valores em um vetor e mostre o dobro de cada um.", te: [[[1,2,3,4,5],[2,4,6,8,10]]] },
-    { k: 8, n: 2, e: "Preencha um vetor de 10 posições com os quadrados de 1 a 10, sem ler nada do teclado.", te: [[[],[1,4,9,16,25,36,49,64,81,100]]] },
-    { k: 9, n: 2, e: "(Livro 5.9) Leia dois vetores A e B de tamanho N e troque seus conteúdos.", te: [[[2,1,2,8,9],[8,1,9,2]]] },
-    { k: 10, n: 2, e: "Leia N e um vetor de N números. Mostre a soma de todos.", te: [[[3,4,5,6],[15]],[[1,8],[8]]] },
-    { k: 11, n: 2, e: "Leia N. Preencha um vetor com os N primeiros números pares (2, 4, 6, …) e mostre o vetor.", te: [[[4],[2,4,6,8]],[[1],[2]]] },
-    { k: 12, n: 2, e: "Leia N e um vetor A. Crie um vetor B em que cada posição tem o valor de A mais 10. Mostre B.", te: [[[2,1,2],[11,12]],[[1,-10],[0]]] },
-    { k: 13, n: 2, e: "Leia N, um vetor A e um vetor B. Crie C com a soma posição por posição e mostre C.", te: [[[2,1,2,3,4],[4,6]],[[1,7,8],[15]]] },
-    { k: 14, n: 2, e: "Leia N e um vetor de N números. Mostre só os positivos.", te: [[[4,-1,2,-3,4],[2,4]],[[2,-1,0],[]]], x: 1 },
-    { k: 16, n: 2, e: "Leia N, um vetor de N números e uma posição p. Se p for válida, mostre V[p]. Senão, mostre 'Inválida'.", te: [[[3,5,6,7,2],[6]],[[3,5,6,7,4],["Inválida"]],[[2,5,6,0],["Inválida"]]], x: 1 },
-    { k: 17, n: 3, e: "(Livro 5.2) Com A = (4, 6, 7, 1, 0) e B = (7, 1, 3, 1, 2), quanto é a soma dos produtos A[i] * B[i]? Escreva o algoritmo.", te: [[[4,6,7,1,0,7,1,3,1,2],[56]]] },
-    { k: 18, n: 3, e: "Leia N (2 ou mais). Preencha um vetor com a sequência de Fibonacci começando em 1, 1 e mostre o vetor.", te: [[[6],[1,1,2,3,5,8]],[[2],[1,1]]] },
-    { k: 19, n: 3, e: "(Livro 5.19) Leia um inteiro positivo e converta para binário, guardando os restos da divisão por 2 em um vetor. Mostre os algarismos na ordem certa.", te: [[[10],[1,0,1,0]],[[7],[1,1,1]]] },
-    { k: 20, n: 3, e: "Leia N, um vetor A e um vetor B. Crie C intercalando os dois: A[1], B[1], A[2], B[2]… Mostre C.", te: [[[2,1,2,8,9],[1,8,2,9]],[[1,5,6],[5,6]]] }] },
-
-{ n: 17, tit: "Percorrendo vetores", sub: "Média, acima da média, maior e menor", par: "media", parIn: [[1,2,3,4,5,12]],
-  obs: "Em \"Maior e menor sala\", as barras mostram o tamanho de cada valor. Antes de cada losango, diga se a campeã vai mudar.",
-  alg: {
     media: { t: "Média de alunos por sala", in: [31,30,25,30,10,24], c: `Início
   Soma ← 0
   Para C ← 1 Até 6 Faça
@@ -860,26 +1029,48 @@ Fim` } },
 
   Exibir(q)
 Fim` },
-  exs: [
-    { k: 3, n: 1, e: "Leia N e um vetor. Mostre o maior valor.", te: [[[4,3,9,2,5],[9]],[[2,-5,-1],[-1]]] },
-    { k: 4, n: 1, e: "Leia N e um vetor. Mostre quantas posições têm valor zero.", te: [[[4,0,1,0,2],[2]],[[2,1,1],[0]]] },
-    { k: 6, n: 1, e: "Leia N e um vetor de N notas. Mostre a média.", te: [[[4,1,2,3,4],[2.5]],[[2,10,5],[7.5]]] },
-    { k: 7, n: 2, e: "(Livro 5.3) Leia N e um vetor de N números. Mostre a diferença entre o maior e o menor.", te: [[[4,3,10,-2,5],[12]]] },
-    { k: 8, n: 2, e: "Leia as notas de N alunos e mostre a posição de todos os que tiraram menos de 6.", te: [[[4,8,5,3,6],[2,3]]] },
-    { k: 9, n: 2, e: "(Livro 5.7) Leia N e um vetor. Mostre a maior diferença entre dois elementos vizinhos.", te: [[[4,2,9,4,5],[7]]] },
-    { k: 10, n: 2, e: "Leia N e um vetor. Mostre quantos valores estão abaixo da média.", te: [[[4,1,2,3,10],[3]],[[2,5,5],[0]]] },
-    { k: 11, n: 2, e: "Leia N e um vetor. Mostre a posição do menor valor. Em caso de empate, a primeira.", te: [[[4,5,2,8,2],[2]],[[3,1,2,3],[1]]] },
-    { k: 12, n: 2, e: "Leia N e um vetor. Troque todos os negativos por zero e mostre o vetor.", te: [[[3,-1,5,-2],[0,5,0]],[[2,1,2],[1,2]]] },
-    { k: 13, n: 2, e: "Leia N e um vetor. Mostre 'Sim' se todos os valores forem iguais e 'Não' se houver algum diferente.", te: [[[3,2,2,2],["Sim"]],[[3,2,2,1],["Não"]],[[3,1,2,2],["Não"]]], x: 1 },
-    { k: 14, n: 2, e: "(Adaptado do livro 5.5) Desvio médio: calcule a média do vetor e depois a média das distâncias de cada valor até ela. Use abs.", te: [[[4,2,4,6,8],[2]],[[2,5,5],[0]]] },
-    { k: 15, n: 2, e: "Leia N e um vetor. Mostre 'Sim' se ele estiver em ordem crescente e 'Não' se não estiver.", te: [[[3,1,2,3],["Sim"]],[[3,1,3,2],["Não"]],[[3,3,1,2],["Não"]]], x: 1 },
-    { k: 16, n: 2, e: "Leia um número x, depois N e um vetor. Mostre a soma dos valores maiores que x.", te: [[[6,3,5,7,10],[17]],[[6,2,1,6],[0]]] },
-    { k: 17, n: 3, e: "(Livro 5.16, adaptado) Leia as 5 letras do gabarito e depois as 5 respostas de um aluno. Cada acerto vale 2 pontos. Mostre a nota.", te: [[["a","b","c","d","a","a","b","d","d","a"],[8]]] },
-    { k: 18, n: 3, e: "Leia N (2 ou mais) e um vetor sem valores repetidos. Mostre o segundo maior valor, percorrendo o vetor uma vez só.", te: [[[4,9,3,7,1],[7]],[[4,1,2,3,4],[3]],[[2,5,8],[5]]] },
-    { k: 19, n: 3, e: "(Adaptado do livro 5.17) Leia os 6 números sorteados e depois os 6 da aposta, sem repetição. Mostre quantos acertos houve.", te: [[[1,2,3,4,5,6,1,2,3,7,8,9],[3]],[[1,2,3,4,5,6,6,5,4,3,2,1],[6]]] },
-    { k: 20, n: 3, e: "(Adaptado do livro 5.6) Desvio padrão: some os quadrados das diferenças entre cada valor e a média, divida por N e tire a raiz.", te: [[[2,2,4],[1]],[[8,2,4,4,4,5,5,7,9],[2]]] }] },
 
-{ n: 18, tit: "Buscar, trocar e ordenar", sub: "O vetor em ação", par: "passada", parIn: [[3,3,2,1]],
+  exs: [
+    { k: 3, n: 1, e: "Leia 3 números em um vetor e mostre-os na mesma ordem.", te: [[[5,6,7],[5,6,7]],[[0,0,1],[0,0,1]]] },
+    { k: 4, n: 1, e: "Leia N e um vetor de N números. Mostre a soma do primeiro com o último.", te: [[[4,1,2,3,9],[10]],[[2,5,5],[10]]] },
+    { k: 6, n: 1, e: "Leia N e um vetor. Mostre o maior valor.", te: [[[4,3,9,2,5],[9]],[[2,-5,-1],[-1]]] },
+    { k: 8, n: 2, e: "Preencha um vetor de 10 posições com os quadrados de 1 a 10, sem ler nada do teclado.", te: [[[],[1,4,9,16,25,36,49,64,81,100]]] },
+    { k: 9, n: 2, e: "Leia N e um vetor de N números. Mostre a soma de todos.", te: [[[3,4,5,6],[15]],[[1,8],[8]]] },
+    { k: 10, n: 2, e: "Leia N e um vetor de N números. Mostre só os positivos.", te: [[[4,-1,2,-3,4],[2,4]],[[2,-1,0],[]]], x: 1 },
+    { k: 11, n: 2, e: "Leia N, um vetor de N números e uma posição p. Se p for válida, mostre V[p]. Senão, mostre 'Inválida'.", te: [[[3,5,6,7,2],[6]],[[3,5,6,7,4],["Inválida"]],[[2,5,6,0],["Inválida"]]], x: 1 },
+    { k: 12, n: 2, e: "(Livro 5.3) Leia N e um vetor de N números. Mostre a diferença entre o maior e o menor.", te: [[[4,3,10,-2,5],[12]]] },
+    { k: 13, n: 2, e: "Leia as notas de N alunos e mostre a posição de todos os que tiraram menos de 6.", te: [[[4,8,5,3,6],[2,3]]] },
+    { k: 14, n: 2, e: "Leia N e um vetor. Mostre quantos valores estão abaixo da média.", te: [[[4,1,2,3,10],[3]],[[2,5,5],[0]]] },
+    { k: 15, n: 2, e: "Leia N e um vetor. Mostre a posição do menor valor. Em caso de empate, a primeira.", te: [[[4,5,2,8,2],[2]],[[3,1,2,3],[1]]] },
+    { k: 16, n: 2, e: "Leia N e um vetor. Mostre 'Sim' se ele estiver em ordem crescente e 'Não' se não estiver.", te: [[[3,1,2,3],["Sim"]],[[3,1,3,2],["Não"]],[[3,3,1,2],["Não"]]], x: 1 },
+    { k: 17, n: 3, e: "Leia N (2 ou mais). Preencha um vetor com a sequência de Fibonacci começando em 1, 1 e mostre o vetor.", te: [[[6],[1,1,2,3,5,8]],[[2],[1,1]]] },
+    { k: 18, n: 3, e: "Leia N, um vetor A e um vetor B. Crie C intercalando os dois: A[1], B[1], A[2], B[2]… Mostre C.", te: [[[2,1,2,8,9],[1,8,2,9]],[[1,5,6],[5,6]]] },
+    { k: 19, n: 3, e: "(Livro 5.16, adaptado) Leia as 5 letras do gabarito e depois as 5 respostas de um aluno. Cada acerto vale 2 pontos. Mostre a nota.", te: [[["a","b","c","d","a","a","b","d","d","a"],[8]]] },
+    { k: 20, n: 3, e: "Leia N (2 ou mais) e um vetor sem valores repetidos. Mostre o segundo maior valor, percorrendo o vetor uma vez só.", te: [[[4,9,3,7,1],[7]],[[4,1,2,3,4],[3]],[[2,5,8],[5]]] },
+    { k: 22, n: 4, e: "Leia N e um vetor. Mostre quantas vezes o maior valor aparece.", te: [[[5,7,2,7,7,1],[3]],[[3,1,2,3],[1]]] },
+    { k: 23, n: 4, e: "Leia N e um vetor de inteiros. Separe em dois vetores, um com os pares e outro com os ímpares, e mostre primeiro os pares e depois os ímpares. Cada vetor precisa do seu próprio contador.", te: [[[5,1,2,3,4,6],[2,4,6,1,3]],[[3,5,8,7],[8,5,7]]] }],
+  qz: [
+    { q: "O que é exibido?", o: ["7 4","4 7","4 4","7 7"], r: 1, p: "A variável troca guardou o 7 antes de V[1] receber o 4.", c: `Início
+  V[1] ← 7
+  V[2] ← 4
+  troca ← V[1]
+  V[1] ← V[2]
+  V[2] ← troca
+  Exibir(V[1], V[2])
+Fim` },
+    { q: "O que é exibido?", o: ["1 2 3 4","2 4 6","4 8","2 4 6 8"], r: 3, p: "Cada posição i guarda o dobro de i.", c: `Início
+  Para i ← 1 Até 4 Faça
+    V[i] ← i * 2
+  Fim Para
+  Para i ← 1 Até 4 Faça
+    Exibir(V[i])
+  Fim Para
+Fim` },
+    { q: "V tem 5 posições, de 1 a 5. Qual comando dá erro?", o: ["V[6] ← 10","V[5] ← 10","V[2 + 1] ← 10","V[1] ← V[5]"], r: 0, p: "A posição 6 não existe. Já V[2 + 1] é a posição 3." },
+    { q: "Como declarar, no VisuAlg, um vetor com 10 notas?", o: ["vetor notas[10]","notas[10]: real","notas: vetor [1..10] de real","notas: real[10]"], r: 2, p: "Nome, dois-pontos, a palavra vetor, o intervalo e o tipo." },
+    { q: "Qual é a principal vantagem do vetor?", o: ["Deixar a tela menor","Guardar muitos valores do mesmo tipo com um nome só","Acabar com as repetições","Misturar números e textos"], r: 1, p: "Com um nome e um índice, um Para percorre todos os valores." }] },
+
+{ n: 16, tit: "Buscar, trocar e ordenar", sub: "O vetor em ação", par: "passada", parIn: [[3,3,2,1]],
   obs: "Rode \"Ordenação por trocas\" e acompanhe as barras. Depois de cada passada, qual barra já está no lugar certo?",
   alg: {
     busca: { t: "Procurar um valor", in: [5,8,3,9,1,7,9], c: `Início
@@ -942,6 +1133,7 @@ Fim` } },
     Exibir(V[i])
   Fim Para
 Fim` },
+
   exs: [
     { k: 3, n: 1, e: "Leia x, depois N e um vetor. Mostre 'Sim' se x estiver no vetor e 'Não' se não estiver.", te: [[[5,3,1,5,7],["Sim"]],[[4,3,1,5,7],["Não"]]], x: 1 },
     { k: 5, n: 1, e: "Leia N e um vetor. Troque o primeiro com o último e mostre o vetor.", te: [[[4,1,2,3,4],[4,2,3,1]],[[2,8,9],[9,8]]] },
@@ -959,8 +1151,8 @@ Fim` },
     { k: 19, n: 3, e: "Leia N e um vetor. Crie outro vetor sem os valores repetidos, mantendo a ordem, e mostre-o.", te: [[[5,1,2,1,3,2],[1,2,3]],[[3,4,4,4],[4]]] },
     { k: 20, n: 3, e: "Busca binária: leia x, depois N e um vetor já ordenado. Olhe o meio e descarte a metade em que x não pode estar. Mostre a posição de x ou 0.", te: [[[7,6,1,3,5,7,9,11],[4]],[[2,6,1,3,5,7,9,11],[0]],[[1,3,1,2,3],[1]]] }] },
 
-{ n: 19, tit: "Matrizes", sub: "Linhas e colunas", par: "leitura", parIn: [[1,2,5,6]],
-  obs: "Compare \"Ler uma matriz\" com \"Percorrer por colunas\": em que direção a luz anda em cada um?",
+{ n: 17, tit: "Matrizes", sub: "Linhas, colunas e dois Para", par: "leitura", parIn: [[1,2,5,6]],
+  obs: "Em \"Ler uma matriz\", siga a luz linha por linha. Depois abra \"Desenho com pixels\", mude a condição e crie outra figura.",
   alg: {
     leitura: { t: "Ler uma matriz N × M", in: [2,4,95,58,52,120,80,65,0,13], c: `Início
   Ler(N, M)
@@ -988,33 +1180,7 @@ Fim` },
     Fim Para
   Fim Para
   Exibir(M[1, 4], M[3, 1])
-Fim` } },
-  des: { t: "Soma de tudo", e: "(Livro 5.22) Leia N, M e uma matriz N × M. Mostre a soma de todos os elementos.", te: [[[2,2,1,2,3,4],[10]],[[1,3,5,5,5],[15]],[[3,2,1,1,1,1,1,1],[6]]], base: `Início
-  Ler(N, M)
-  S ← 0
-
-  Exibir(S)
 Fim` },
-  exs: [
-    { k: 4, n: 1, e: "Preencha uma matriz 2 × 3 com o número 1 em todas as posições e mostre cada elemento.", te: [[[],[1,1,1,1,1,1]]] },
-    { k: 6, n: 1, e: "Leia uma matriz 2 × 2 e mostre só os elementos da linha 2.", te: [[[1,2,3,4],[3,4]],[[5,6,7,8],[7,8]]] },
-    { k: 8, n: 2, e: "Leia uma matriz 2 × 3 e mostre o maior valor.", te: [[[3,8,2,9,1,4],[9]]] },
-    { k: 9, n: 2, e: "Conte quantas salas vazias (valor 0) existem em uma matriz N × M.", te: [[[2,4,95,58,52,120,80,65,0,13],[1]]] },
-    { k: 10, n: 2, e: "Leia N, M e uma matriz N × M. Mostre o menor valor.", te: [[[2,2,4,2,8,6],[2]],[[1,3,5,6,-1],[-1]]] },
-    { k: 11, n: 2, e: "Leia N, M e uma matriz N × M. Mostre a média dos elementos.", te: [[[2,2,1,2,3,6],[3]],[[1,2,5,10],[7.5]]] },
-    { k: 12, n: 2, e: "Leia N, M e uma matriz N × M de inteiros. Mostre quantos são pares.", te: [[[2,2,1,2,4,6],[3]],[[1,2,1,3],[0]]] },
-    { k: 13, n: 2, e: "Leia N, M e uma matriz N × M. Dobre cada elemento dentro da matriz e mostre todos, linha por linha.", te: [[[1,2,3,4],[6,8]],[[2,1,5,0],[10,0]]] },
-    { k: 14, n: 2, e: "Leia duas matrizes 2 × 2, A e depois B. Crie C com a soma posição por posição e mostre C linha por linha.", te: [[[1,2,3,4,10,20,30,40],[11,22,33,44]],[[0,0,0,0,1,1,1,1],[1,1,1,1]]] },
-    { k: 15, n: 2, e: "Leia N, M e uma matriz sem repetições. Mostre a linha e a coluna do maior valor.", te: [[[2,2,1,9,3,4],[1,2]],[[2,1,3,8],[2,1]]] },
-    { k: 16, n: 2, e: "Leia x, N, M e uma matriz N × M. Mostre 'Sim' se x estiver na matriz e 'Não' se não estiver.", te: [[[7,2,2,1,7,3,4],["Sim"]],[[9,2,2,1,7,3,4],["Não"]]], x: 1 },
-    { k: 17, n: 3, e: "(Livro 5.27) Some os elementos de uma matriz cuja soma dos índices (linha + coluna) seja par.", te: [[[2,2,1,2,3,4],[5]],[[3,3,1,2,3,4,5,6,7,8,9],[25]]] },
-    { k: 18, n: 3, e: "Leia N, M e uma matriz N × M. Crie a transposta T, em que linhas viram colunas, e mostre T linha por linha.", te: [[[2,3,1,2,3,4,5,6],[1,4,2,5,3,6]],[[1,2,8,9],[8,9]]] },
-    { k: 19, n: 3, e: "Leia N e M. Preencha a matriz com 1, 2, 3, … linha por linha, calculando o valor só com i, j e M. Mostre a última linha.", te: [[[3,4],[9,10,11,12]],[[2,2],[3,4]]] },
-    { k: 20, n: 3, e: "Leia N e monte um tabuleiro N × N com 1 nas casas em que i + j é par e 0 nas outras. Mostre quantas casas têm 1.", te: [[[3],[5]],[[8],[32]]] }] },
-
-{ n: 20, tit: "Matrizes em projeto", sub: "Linhas, colunas, diagonal e o projeto final", par: "diagonal", parIn: [[2,1,2,3,4]],
-  obs: "Em \"Desenho com pixels\", mude a condição e crie outro desenho: uma borda, um tabuleiro de xadrez, uma letra.",
-  alg: {
     linhas: { t: "Soma de cada linha", in: [2,3,1,2,3,10,20,30], c: `Início
   Ler(N, M)
   Para i ← 1 Até N Faça
@@ -1082,22 +1248,135 @@ Fim` } },
 
   Exibir(S)
 Fim` },
+
   exs: [
-    { k: 3, n: 1, e: "Leia N, uma matriz N × N e o número de uma linha k. Mostre a soma da linha k.", te: [[[2,1,2,3,4,1],[3]],[[2,1,2,3,4,2],[7]]] },
-    { k: 6, n: 1, e: "Leia N e uma matriz N × N. Mostre a soma da diagonal secundária.", te: [[[3,1,2,3,4,5,6,7,8,9],[15]],[[2,1,2,3,4],[5]]] },
-    { k: 7, n: 2, e: "(Livro 5.23) Leia N, um número k e uma matriz N × N. Multiplique por k só os elementos da diagonal principal e mostre a diagonal.", te: [[[2,10,1,2,3,4],[10,40]]] },
-    { k: 8, n: 2, e: "(Livro 5.26) Some os elementos abaixo da diagonal principal de uma matriz N × N.", te: [[[3,1,2,3,4,5,6,7,8,9],[19]]] },
-    { k: 9, n: 2, e: "Leia N e desenhe só a borda de uma imagem N × N, com 1 na borda e 0 dentro. Mostre quantos pixels ficaram acesos.", te: [[[4],[12]]] },
-    { k: 10, n: 2, e: "Leia N, M e uma matriz N × M. Mostre o maior valor de cada linha.", te: [[[2,3,1,5,2,9,3,4],[5,9]],[[2,2,-1,-2,0,7],[-1,7]]] },
-    { k: 11, n: 2, e: "Leia N, M e uma matriz N × M. Mostre a média de cada coluna.", te: [[[2,2,1,2,3,4],[2,3]],[[2,1,5,10],[7.5]]] },
-    { k: 12, n: 2, e: "Leia N e uma matriz N × N. Mostre a soma dos elementos acima da diagonal principal.", te: [[[3,1,2,3,4,5,6,7,8,9],[11]],[[2,1,2,3,4],[2]]] },
-    { k: 13, n: 2, e: "Leia N, M, um número k e uma matriz N × M. Multiplique todos os elementos por k e mostre a matriz linha por linha.", te: [[[2,2,3,1,2,3,4],[3,6,9,12]],[[1,2,0,5,6],[0,0]]] },
-    { k: 14, n: 2, e: "Leia N e uma matriz N × N. Mostre 'Sim' se ela for a identidade (1 na diagonal principal e 0 no resto) e 'Não' se não for.", te: [[[2,1,0,0,1],["Sim"]],[[2,1,0,1,1],["Não"]]], x: 1 },
-    { k: 15, n: 2, e: "Leia N (2 ou mais), M e uma matriz N × M. Troque a linha 1 com a linha 2 e mostre a matriz linha por linha.", te: [[[2,2,1,2,3,4],[3,4,1,2]],[[2,1,8,9],[9,8]]] },
-    { k: 16, n: 2, e: "Leia N, M e uma matriz N × M. Mostre o número da linha com a maior soma (no projeto, a fileira mais cheia). Em caso de empate, a primeira.", te: [[[2,2,1,2,3,4],[2]],[[2,2,1,1,1,1],[1]]] },
-    { k: 17, n: 3, e: "Comece o projeto: crie a matriz 6 × 8 com zeros e leia fileira e poltrona até serem um lugar que existe. Reserve, mostre 'Reservado' e quantas poltronas continuam livres.", te: [[[9,9,3,5],["Reservado",47]]], x: 1 },
-    { k: 18, n: 3, e: "(Adaptado do livro 5.24) Leia duas matrizes 2 × 2, A e depois B. Calcule o produto: cada C[i, j] é a soma de A[i, k] * B[k, j]. Mostre C linha por linha.", te: [[[1,2,3,4,5,6,7,8],[19,22,43,50]],[[1,0,0,1,5,6,7,8],[5,6,7,8]]] },
-    { k: 19, n: 3, e: "Leia N e uma matriz N × N. Mostre 'Sim' se ela for simétrica, ou seja, A[i, j] = A[j, i] em todas as posições. Senão, 'Não'.", te: [[[2,1,5,5,2],["Sim"]],[[2,1,5,4,2],["Não"]]], x: 1 },
-    { k: 20, n: 3, e: "(Adaptado do livro 5.29) Compacte uma linha de pixels: leia N e N valores 0 ou 1 e mostre, para cada sequência de iguais, a quantidade e o valor. Exemplo: 0 0 1 1 1 vira 2 0 3 1.", te: [[[8,0,0,1,1,1,0,1,1],[2,0,3,1,1,0,2,1]],[[3,1,1,1],[3,1]]] }] },
+    { k: 3, n: 1, e: "Preencha uma matriz 2 × 3 com o número 1 em todas as posições e mostre cada elemento.", te: [[[],[1,1,1,1,1,1]]] },
+    { k: 5, n: 1, e: "Leia uma matriz 2 × 2 e mostre só os elementos da linha 2.", te: [[[1,2,3,4],[3,4]],[[5,6,7,8],[7,8]]] },
+    { k: 7, n: 1, e: "Leia N, uma matriz N × N e o número de uma linha k. Mostre a soma da linha k.", te: [[[2,1,2,3,4,1],[3]],[[2,1,2,3,4,2],[7]]] },
+    { k: 8, n: 2, e: "Leia uma matriz 2 × 3 e mostre o maior valor.", te: [[[3,8,2,9,1,4],[9]]] },
+    { k: 9, n: 2, e: "Conte quantas salas vazias (valor 0) existem em uma matriz N × M.", te: [[[2,4,95,58,52,120,80,65,0,13],[1]]] },
+    { k: 10, n: 2, e: "Leia N, M e uma matriz N × M. Mostre a média dos elementos.", te: [[[2,2,1,2,3,6],[3]],[[1,2,5,10],[7.5]]] },
+    { k: 11, n: 2, e: "Leia duas matrizes 2 × 2, A e depois B. Crie C com a soma posição por posição e mostre C linha por linha.", te: [[[1,2,3,4,10,20,30,40],[11,22,33,44]],[[0,0,0,0,1,1,1,1],[1,1,1,1]]] },
+    { k: 12, n: 2, e: "Leia x, N, M e uma matriz N × M. Mostre 'Sim' se x estiver na matriz e 'Não' se não estiver.", te: [[[7,2,2,1,7,3,4],["Sim"]],[[9,2,2,1,7,3,4],["Não"]]], x: 1 },
+    { k: 13, n: 2, e: "(Livro 5.26) Some os elementos abaixo da diagonal principal de uma matriz N × N.", te: [[[3,1,2,3,4,5,6,7,8,9],[19]]] },
+    { k: 14, n: 2, e: "Leia N, M e uma matriz N × M. Mostre o maior valor de cada linha.", te: [[[2,3,1,5,2,9,3,4],[5,9]],[[2,2,-1,-2,0,7],[-1,7]]] },
+    { k: 15, n: 2, e: "Leia N, M e uma matriz N × M. Mostre a média de cada coluna.", te: [[[2,2,1,2,3,4],[2,3]],[[2,1,5,10],[7.5]]] },
+    { k: 16, n: 2, e: "Leia N, M e uma matriz N × M. Mostre o número da linha com a maior soma (no cinema, a fileira mais cheia). Em caso de empate, a primeira.", te: [[[2,2,1,2,3,4],[2]],[[2,2,1,1,1,1],[1]]] },
+    { k: 17, n: 3, e: "Leia N, M e uma matriz N × M. Crie a transposta T, em que linhas viram colunas, e mostre T linha por linha.", te: [[[2,3,1,2,3,4,5,6],[1,4,2,5,3,6]],[[1,2,8,9],[8,9]]] },
+    { k: 18, n: 3, e: "Leia N e monte um tabuleiro N × N com 1 nas casas em que i + j é par e 0 nas outras. Mostre quantas casas têm 1.", te: [[[3],[5]],[[8],[32]]] },
+    { k: 19, n: 3, e: "Comece o mapa do cinema: crie a matriz 6 × 8 com zeros e leia fileira e poltrona até serem um lugar que existe. Reserve, mostre 'Reservado' e quantas poltronas continuam livres.", te: [[[9,9,3,5],["Reservado",47]]], x: 1 },
+    { k: 20, n: 3, e: "(Adaptado do livro 5.24) Leia duas matrizes 2 × 2, A e depois B. Calcule o produto: cada C[i, j] é a soma de A[i, k] * B[k, j]. Mostre C linha por linha.", te: [[[1,2,3,4,5,6,7,8],[19,22,43,50]],[[1,0,0,1,5,6,7,8],[5,6,7,8]]] }],
+  qz: [
+    { q: "Quantos elementos tem uma matriz 3 × 2?", o: ["5","3","6","2"], r: 2, p: "3 linhas vezes 2 colunas." },
+    { q: "Em A[3, 1], o que significam o 3 e o 1?", o: ["Linha 3, coluna 1","Coluna 3, linha 1","3 linhas e 1 coluna","O valor 3.1"], r: 0, p: "Primeiro a linha, depois a coluna." },
+    { q: "O que é exibido?", o: ["1 2 3 4","2 3 3 4","1 1 2 2","1 2 2 4"], r: 3, p: "1×1, 1×2, 2×1 e 2×2.", c: `Início
+  Para i ← 1 Até 2 Faça
+    Para j ← 1 Até 2 Faça
+      M[i, j] ← i * j
+      Exibir(M[i, j])
+    Fim Para
+  Fim Para
+Fim` },
+    { q: "Como declarar, no VisuAlg, uma matriz de inteiros com 3 linhas e 2 colunas?", o: ["m: matriz [3, 2] de inteiro","m: vetor [1..3, 1..2] de inteiro","m: vetor [1..2, 1..3] de inteiro","m: vetor [3][2] de inteiro"], r: 1, p: "É a palavra vetor com dois intervalos: linhas e depois colunas." },
+    { q: "O que é preciso para ler todos os elementos de uma matriz N × M?", o: ["Um Para","Um Caso","Dois Para, um dentro do outro","Dois Para, um depois do outro"], r: 2, p: "O de fora percorre as linhas e o de dentro percorre as colunas." }] },
+
+{ n: 18, tit: "Avaliação 3", sub: "Encontros 15 a 17. Revise antes com o quiz", 
+  alg: {
+ },
+
+  exs: [],
+  qz: [
+    { q: "O que é exibido?", o: ["7 4","4 7","4 4","7 7"], r: 1, p: "A variável troca guardou o 7 antes de V[1] receber o 4.", c: `Início
+  V[1] ← 7
+  V[2] ← 4
+  troca ← V[1]
+  V[1] ← V[2]
+  V[2] ← troca
+  Exibir(V[1], V[2])
+Fim` },
+    { q: "O que é exibido?", o: ["1 2 3 4","2 4 6","4 8","2 4 6 8"], r: 3, p: "Cada posição i guarda o dobro de i.", c: `Início
+  Para i ← 1 Até 4 Faça
+    V[i] ← i * 2
+  Fim Para
+  Para i ← 1 Até 4 Faça
+    Exibir(V[i])
+  Fim Para
+Fim` },
+    { q: "V tem 5 posições, de 1 a 5. Qual comando dá erro?", o: ["V[6] ← 10","V[5] ← 10","V[2 + 1] ← 10","V[1] ← V[5]"], r: 0, p: "A posição 6 não existe. Já V[2 + 1] é a posição 3." },
+    { q: "Como declarar, no VisuAlg, um vetor com 10 notas?", o: ["vetor notas[10]","notas[10]: real","notas: vetor [1..10] de real","notas: real[10]"], r: 2, p: "Nome, dois-pontos, a palavra vetor, o intervalo e o tipo." },
+    { q: "Qual é a principal vantagem do vetor?", o: ["Deixar a tela menor","Guardar muitos valores do mesmo tipo com um nome só","Acabar com as repetições","Misturar números e textos"], r: 1, p: "Com um nome e um índice, um Para percorre todos os valores." },
+    { q: "Quantos elementos tem uma matriz 3 × 2?", o: ["5","3","6","2"], r: 2, p: "3 linhas vezes 2 colunas." },
+    { q: "Em A[3, 1], o que significam o 3 e o 1?", o: ["Linha 3, coluna 1","Coluna 3, linha 1","3 linhas e 1 coluna","O valor 3.1"], r: 0, p: "Primeiro a linha, depois a coluna." },
+    { q: "O que é exibido?", o: ["1 2 3 4","2 3 3 4","1 1 2 2","1 2 2 4"], r: 3, p: "1×1, 1×2, 2×1 e 2×2.", c: `Início
+  Para i ← 1 Até 2 Faça
+    Para j ← 1 Até 2 Faça
+      M[i, j] ← i * j
+      Exibir(M[i, j])
+    Fim Para
+  Fim Para
+Fim` },
+    { q: "Como declarar, no VisuAlg, uma matriz de inteiros com 3 linhas e 2 colunas?", o: ["m: matriz [3, 2] de inteiro","m: vetor [1..3, 1..2] de inteiro","m: vetor [1..2, 1..3] de inteiro","m: vetor [3][2] de inteiro"], r: 1, p: "É a palavra vetor com dois intervalos: linhas e depois colunas." },
+    { q: "O que é preciso para ler todos os elementos de uma matriz N × M?", o: ["Um Para","Um Caso","Dois Para, um dentro do outro","Dois Para, um depois do outro"], r: 2, p: "O de fora percorre as linhas e o de dentro percorre as colunas." }] },
+
+{ n: 19, tit: "Recuperação", sub: "30 exercícios para rever as três partes", rec: 1, 
+  alg: {
+ },
+
+  exs: [
+    { k: 1, n: 1, e: "Leia um valor em reais e a cotação do dólar. Mostre quantos dólares dá para comprar.", te: [[[550,5.5],[100]],[[100,5],[20]]] },
+    { k: 2, n: 1, e: "Juros simples: leia o capital, a taxa mensal em % e o número de meses. Mostre o montante (capital mais juros).", te: [[[1000,2,5],[1100]],[[200,10,1],[220]]] },
+    { k: 3, n: 1, e: "Uma loja acrescenta 5% no total das compras parceladas. Leia o total e o número de parcelas e mostre o valor de cada parcela.", te: [[[200,4],[52.5]],[[1000,10],[105]]] },
+    { k: 4, n: 1, e: "Leia uma letra minúscula e mostre 'Vogal' ou 'Consoante'.", te: [[["a"],["Vogal"]],[["u"],["Vogal"]],[["b"],["Consoante"]]], x: 1 },
+    { k: 5, n: 1, e: "Conversor: leia a opção e o valor. 1 converte km em metros, 2 converte metros em cm e 3 converte kg em gramas. Mostre o resultado.", te: [[[1,2],[2000]],[[2,3],[300]],[[3,1.5],[1500]]] },
+    { k: 6, n: 1, e: "Leia um algarismo de 0 a 5 e mostre por extenso. Outro valor: 'Fora'.", te: [[[3],["três"]],[[0],["zero"]],[[8],["Fora"]]], x: 1 },
+    { k: 7, n: 1, e: "Escreva o algoritmo que lê o consumo de luz em kWh e mostra o valor: até 100 kWh, R$ 0,80 por kWh; acima disso, R$ 1,00 por kWh sobre todo o consumo.", te: [[[100],[80]],[[150],[150]]] },
+    { k: 8, n: 1, e: "Este algoritmo deveria dizer se o número é 'Par' ou 'Ímpar'. Corrija.", te: [[[4],["Par"]],[[5],["Ímpar"]]], x: 1, b: `Início
+  Ler(n)
+  Se n mod 2 = 1 Então
+    Exibir('Par')
+  Senão
+    Exibir('Ímpar')
+  Fim Se
+Fim` },
+    { k: 9, n: 1, e: "Este algoritmo deveria trocar x e y. Corrija.", te: [[[1,2],[2,1]],[[8,3],[3,8]]], b: `Início
+  Ler(x, y)
+  x ← y
+  y ← x
+  Exibir(x, y)
+Fim` },
+    { k: 10, n: 1, e: "Deveria mostrar 'Fora' se x não está entre 0 e 10, mas sempre diz 'Dentro'. Corrija.", te: [[[-1],["Fora"]],[[11],["Fora"]],[[5],["Dentro"]]], x: 1, b: `Início
+  Ler(x)
+  Se (x < 0) and (x > 10) Então
+    Exibir('Fora')
+  Senão
+    Exibir('Dentro')
+  Fim Se
+Fim` },
+    { k: 11, n: 2, e: "Leia A e B, com A menor que B, e mostre todos os números de A até B, incluindo os dois.", te: [[[3,6],[3,4,5,6]],[[1,2],[1,2]]] },
+    { k: 12, n: 2, e: "Leia N e mostre os múltiplos de 3 de 3 até N.", te: [[[10],[3,6,9]],[[2],[]]] },
+    { k: 13, n: 2, e: "Leia N e mostre quantos números de 1 até N são divisíveis por 5.", te: [[[100],[20]],[[4],[0]]] },
+    { k: 14, n: 2, e: "Leia a idade de 5 pessoas e mostre quantas são maiores de idade (18 anos ou mais).", te: [[[15,18,20,17,30],[3]],[[1,2,3,4,5],[0]]] },
+    { k: 16, n: 2, e: "Leia números e conte quantos são positivos. Pare quando digitarem um número negativo.", te: [[[3,5,8,-1],[3]],[[-4],[0]]] },
+    { k: 17, n: 2, e: "Leia números positivos até digitarem -1 e mostre o maior deles.", te: [[[4,9,2,-1],[9]],[[7,-1],[7]]] },
+    { k: 18, n: 2, e: "Este algoritmo deveria mostrar a soma de 1 até N, mas mostra só o último número. Corrija.", te: [[[4],[10]],[[10],[55]]], b: `Início
+  Ler(N)
+  Para i ← 1 Até N Faça
+    S ← 0
+    S ← S + i
+  Fim Para
+  Exibir(S)
+Fim` },
+    { k: 19, n: 2, e: "Leia N e mostre a soma acumulada a cada passo: 1, depois 1 + 2, depois 1 + 2 + 3, até N.", te: [[[4],[1,3,6,10]],[[2],[1,3]]] },
+    { k: 20, n: 2, e: "Leia letras até digitarem a letra 'x' e mostre quantas foram lidas, sem contar o x.", te: [[["a","b","c","x"],[3]],[["x"],[0]]] },
+    { k: 21, n: 3, e: "Leia 5 valores em um vetor e mostre o dobro de cada um.", te: [[[1,2,3,4,5],[2,4,6,8,10]]] },
+    { k: 22, n: 3, e: "Leia N, um vetor A e um vetor B. Crie C com a soma posição por posição e mostre C.", te: [[[2,1,2,3,4],[4,6]],[[1,7,8],[15]]] },
+    { k: 23, n: 3, e: "Leia N e um vetor. Mostre quantas posições têm valor zero.", te: [[[4,0,1,0,2],[2]],[[2,1,1],[0]]] },
+    { k: 24, n: 3, e: "Leia N e um vetor de N notas. Mostre a média.", te: [[[4,1,2,3,4],[2.5]],[[2,10,5],[7.5]]] },
+    { k: 25, n: 3, e: "Leia N e um vetor. Troque todos os negativos por zero e mostre o vetor.", te: [[[3,-1,5,-2],[0,5,0]],[[2,1,2],[1,2]]] },
+    { k: 26, n: 3, e: "Leia um número x, depois N e um vetor. Mostre a soma dos valores maiores que x.", te: [[[6,3,5,7,10],[17]],[[6,2,1,6],[0]]] },
+    { k: 27, n: 3, e: "Leia N, M e uma matriz N × M. Mostre o menor valor.", te: [[[2,2,4,2,8,6],[2]],[[1,3,5,6,-1],[-1]]] },
+    { k: 28, n: 3, e: "Leia N, M e uma matriz N × M de inteiros. Mostre quantos são pares.", te: [[[2,2,1,2,4,6],[3]],[[1,2,1,3],[0]]] },
+    { k: 29, n: 3, e: "(Livro 5.23) Leia N, um número k e uma matriz N × N. Multiplique por k só os elementos da diagonal principal e mostre a diagonal.", te: [[[2,10,1,2,3,4],[10,40]]] },
+    { k: 30, n: 3, e: "Leia N e uma matriz N × N. Mostre a soma dos elementos acima da diagonal principal.", te: [[[3,1,2,3,4,5,6,7,8,9],[11]],[[2,1,2,3,4],[2]]] }] },
 
 ];
